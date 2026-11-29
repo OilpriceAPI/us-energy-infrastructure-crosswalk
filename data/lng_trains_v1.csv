@@ -1,0 +1,48 @@
+opa_asset_id,terminal_name,eia_project_name,train,state,eia_sheet_category,project_status,baseload_bcfd,baseload_mtpa,peak_bcfd,peak_mtpa,in_service_date,commercial_start_date
+us-lng-ak-alaska-lng,Alaska LNG,Alaska LNG,3 trains (proposed),AK,approved_not_under_construction,Proposed,2.55,20.0,,,,
+us-lng-ga-elba-island,Elba Island,Elba Island,Trains 1-5A,GA,existing_or_under_construction,Commercial operation,0.16,1.25,0.22,1.45,2019-09-01,2019-09-01
+us-lng-ga-elba-island,Elba Island,Elba Island,Trains 6-10A,GA,existing_or_under_construction,Commercial operation,0.16,1.25,0.22,1.45,2020-05-01,2020-08-01
+us-lng-la-calcasieu-pass,Calcasieu Pass,Calcasieu Pass,Trains 1-9C,LA,existing_or_under_construction,Commercial operation,0.66,5.0,0.88,,2022-03-01,2022-05-01
+us-lng-la-calcasieu-pass,Calcasieu Pass,Calcasieu Pass,Trains 10-18C,LA,existing_or_under_construction,Commercial operation,0.66,5.0,0.88,,2022-09-01,2023-10-01
+us-lng-la-cameron,Cameron,Cameron,Train 1B,LA,existing_or_under_construction,Commercial operation,0.59,4.5,,4.99,2019-05-01,2019-07-01
+us-lng-la-cameron,Cameron,Cameron,Train 2B,LA,existing_or_under_construction,Commercial operation,0.59,4.5,,4.99,2019-12-01,2020-03-02
+us-lng-la-cameron,Cameron,Cameron,Train 3B,LA,existing_or_under_construction,Commercial operation,0.59,4.5,,4.99,2020-08-01,2020-08-02
+us-lng-la-cameron,Cameron,Cameron LNG Train 4,1 trains (proposed),LA,approved_not_under_construction,"Completed FEED on a new design of one larger-size train, rather than 2 trains as was initially proposed. Awarded EPC contract to Bechtel. FID TBA",0.96,6.75,,,,
+us-lng-la-commonwealth-lng,Commonwealth LNG,Commonwealth LNG,Trains 1-6,LA,existing_or_under_construction,Under construction,1.09,8.4,1.21,9.5,2030,
+us-lng-la-lake-charles-lng,Lake Charles LNG,Lake Charles LNG,3 trains (proposed),LA,approved_not_under_construction,"Completed FEED, reviewed EPC tenders, signed a preliminary EPC contract with a consortium led by Technip Energies and KBR. FID TBAD",2.17,16.5,,,,
+us-lng-la-plaquemines-lng,Plaquemines LNG,Plaquemines LNG Phase 1,Trains 1-18E,LA,existing_or_under_construction,Commissioning,1.32,9.9,1.89,,2024-12-01,
+us-lng-la-plaquemines-lng,Plaquemines LNG,Plaquemines LNG Phase 2,Trains 19-36E,LA,existing_or_under_construction,Commissioning,1.32,9.9,1.96,,2025-09-01,
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 1,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2016-02-01,2016-05-01
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 2,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2016-08-01,2016-10-01
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 3,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2017-01-01,2017-03-01
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 4,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2017-08-01,2017-10-01
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 5,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2018-11-01,2019-03-01
+us-lng-la-sabine-pass,Sabine Pass,Sabine Pass,Train 6,LA,existing_or_under_construction,Commercial operation,0.59,4.5,0.76,5.76,2021-12-01,2022-02-01
+us-lng-la-venture-global-cp2,Venture Global CP2,Venture Global CP2 Phase 1,Trains 1-26,LA,existing_or_under_construction,Under construction,2.04,14.4,2.86,,2H2027,
+us-lng-la-venture-global-cp2,Venture Global CP2,Venture Global CP2 Phase 2,Trains 27-36,LA,existing_or_under_construction,Under construction,0.61,5.6,1.1,,1H2029,
+us-lng-la-woodside-louisiana-lng,Woodside Louisiana LNG,Woodside Louisiana LNG (formerly Driftwood LNG) Phase 2,2 trains (proposed),LA,approved_not_under_construction,"Completed FEED, awarded EPC contract to Bechtel Energy, issued limited notice to proceed to commence construction, FID TBA",1.45,11.04,,,,
+us-lng-la-woodside-louisiana-lng,Woodside Louisiana LNG,Woodside Louisiana LNG Phase 1,Trains 1-3,LA,existing_or_under_construction,Under constructionH,2.18,16.56,2.18,16.56,2029,
+us-lng-md-cove-point,Cove Point,Cove Point,Train 1,MD,existing_or_under_construction,Commercial operation,0.69,5.25,0.76,5.75,2018-03-01,2018-04-01
+us-lng-ms-gulf-lng,Gulf LNG,Gulf LNG,2 trains (proposed),MS,approved_not_under_construction,Undergoing FEED,1.43,10.85,,,,
+us-lng-tx-corpus-christi,Corpus Christi,Corpus Christi,Train 1,TX,existing_or_under_construction,Commercial operation,0.6,4.52,0.8,6.07,2018-12-01,2019-03-01
+us-lng-tx-corpus-christi,Corpus Christi,Corpus Christi,Train 2,TX,existing_or_under_construction,Commercial operation,0.6,4.52,0.8,6.07,2019-07-01,2019-08-01
+us-lng-tx-corpus-christi,Corpus Christi,Corpus Christi,Train 3,TX,existing_or_under_construction,Commercial operation,0.6,4.52,0.8,6.07,2020-12-01,2021-03-01
+us-lng-tx-corpus-christi,Corpus Christi,Corpus Christi Liquefaction Midscale,Trains 8-9G,TX,existing_or_under_construction,Under Construction,0.39,2.98,0.61,4.63,2028,
+us-lng-tx-corpus-christi,Corpus Christi,Corpus Christi Liquefaction Stage 3,Trains 1-7F,TX,existing_or_under_construction,Commissioning,1.32,,2.14,16.22,2025-02-01,
+us-lng-tx-freeport,Freeport,Freeport,Train 1,TX,existing_or_under_construction,Commercial operation,0.66,5.0,0.79,6.02,2019-09-01,2019-11-01
+us-lng-tx-freeport,Freeport,Freeport,Train 2,TX,existing_or_under_construction,Commercial operation,0.66,5.0,0.79,6.02,2019-12-01,2020-01-01
+us-lng-tx-freeport,Freeport,Freeport,Train 3,TX,existing_or_under_construction,Commercial operation,0.66,5.0,0.79,6.02,2020-03-01,2020-04-01
+us-lng-tx-freeport,Freeport,Freeport LNG Train 4,1 trains (proposed),TX,approved_not_under_construction,"Completed FEED, awarded EPC contract to Kiewit Energy. FID TBA",0.74,5.1,,,,
+us-lng-tx-golden-pass,Golden Pass,Golden Pass,Train 1D,TX,existing_or_under_construction,Commissioning,0.68,5.2,,6.03,2026-04-01,
+us-lng-tx-golden-pass,Golden Pass,Golden Pass,Train 2D,TX,existing_or_under_construction,Under construction,0.68,5.2,,6.03,2H2026,
+us-lng-tx-golden-pass,Golden Pass,Golden Pass,Train 3D,TX,existing_or_under_construction,Under construction,0.68,5.2,,6.03,1H2027,
+us-lng-tx-port-arthur-lng,Port Arthur LNG,Port Arthur LNG Phase 1,Trains 1-2,TX,existing_or_under_construction,Under construction,1.58,12.0,1.78,,2027,
+us-lng-tx-port-arthur-lng,Port Arthur LNG,Port Arthur LNG Phase 2,Trains 3-4,TX,existing_or_under_construction,Under construction,1.58,12.0,1.78,,2031,
+us-lng-tx-rio-grande-lng,Rio Grande LNG,Rio Grande LNG Phase 1,Train 1I,TX,existing_or_under_construction,Under construction,0.72,5.4,0.79,6.03,2027,
+us-lng-tx-rio-grande-lng,Rio Grande LNG,Rio Grande LNG Phase 1,Train 2I,TX,existing_or_under_construction,Under construction,0.72,5.4,0.79,6.03,2027,
+us-lng-tx-rio-grande-lng,Rio Grande LNG,Rio Grande LNG Phase 1,Train 3I,TX,existing_or_under_construction,Under construction,0.72,5.4,0.79,6.03,2028,
+us-lng-tx-rio-grande-lng,Rio Grande LNG,Rio Grande LNG Phase 2,Train 4I,TX,existing_or_under_construction,Under construction,0.72,5.4,0.79,6.03,2030,
+us-lng-tx-rio-grande-lng,Rio Grande LNG,Rio Grande LNG Phase 2,Train 5I,TX,existing_or_under_construction,Under construction,0.72,5.4,0.79,6.03,2031,
+us-lng-tx-texas-lng,Texas LNG,Texas LNG,2 trains (proposed),TX,approved_not_under_construction,"Completed FEED, selected engineering, procurement, and construction (EPC) contractor. FID targeted for 2026.",0.56,4.0,,,,
+us-lng-us-delfin-flng,Delfin FLNG,Delfin FLNG,2 trains (proposed),US,approved_not_under_construction,"Completed FEED, awarded EPC contract to Samsung Heavy Industries and Black & Veatch. Project was granted DOE authorization for a 5-year extension to 2029 to commence operations.",1.05,8.8,,,,
+us-lng-us-delfin-flng,Delfin FLNG,Delfin FLNG,Train 1,US,existing_or_under_construction,Under construction,0.53,4.0,0.58,4.4,2030,

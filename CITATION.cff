@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this infrastructure crosswalk or matching methodology, please cite it using the metadata below."
+title: "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.0): Refineries, Nuclear Plants, and LNG Terminals"
+type: dataset
+authors:
+  - name: "OilPriceAPI Research"
+    affiliation: "OilPriceAPI"
+version: "1.0.0-2026.11.29"
+date-released: 2026-11-29
+url: "https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk"
+repository-code: "https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk"
+license: CC-BY-4.0
+abstract: "A reproducible, provenance-tracked entity crosswalk linking official U.S. federal energy infrastructure identifiers across EIA-820 refineries, EIA-860M and NRC commercial nuclear plants/units, EIA LNG liquefaction terminals/trains, and EPA FRS/GHGRP facility registries."
+keywords:
+  - energy infrastructure
+  - entity resolution
+  - crosswalk
+  - EIA-820
+  - EIA-860
+  - EPA FRS
+  - NRC
+  - LNG
+  - open data

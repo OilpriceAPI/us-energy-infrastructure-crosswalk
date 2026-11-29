@@ -1,0 +1,46 @@
+{
+  "title": "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.0): Refineries, Nuclear Plants, and LNG Terminals",
+  "description": "Versioned, open-schema entity crosswalk unifying official U.S. federal energy facility registries across operable petroleum refineries (EIA-820 <-> EPA GHGRP / EPA FRS), commercial nuclear power plants and reactor units (EIA-860M <-> EPA FRS <-> NRC Daily Power Reactor Status), and U.S. LNG export liquefaction terminals and trains (EIA U.S. Liquefaction Capacity <-> EPA GHGRP / EPA FRS). Every linkage includes explicit match provenance (match_method, match_confidence, source_url, SHA-256 source digest), and all unresolved facilities are transparently published in an unmatched review queue for community feedback and peer review. Underlying federal registries are U.S. government works (public domain at the source under 17 U.S.C. 105); OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's crosswalk schema, matching methodology, documentation, and reference scripts are licensed under CC-BY-4.0 and MIT.",
+  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "OilPriceAPI Research",
+      "affiliation": "OilPriceAPI"
+    }
+  ],
+  "keywords": [
+    "energy infrastructure",
+    "entity resolution",
+    "crosswalk",
+    "EIA-820",
+    "EIA-860",
+    "EPA FRS",
+    "EPA GHGRP",
+    "NRC",
+    "refineries",
+    "nuclear power",
+    "LNG terminals",
+    "open data",
+    "OilPriceAPI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.oilpriceapi.com",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://btugraph.com/data/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Underlying federal registries (EIA-820, EIA-860M, EIA Liquefaction Capacity, EPA FRS, EPA GHGRP, NRC) are U.S. government works (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI-authored crosswalk schema, linkage classifications, documentation, and methodology are licensed under CC-BY-4.0; reference build and verification scripts under MIT. See NOTICE.md."
+}

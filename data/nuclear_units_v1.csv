@@ -1,0 +1,97 @@
+opa_asset_id,eia_plant_id,eia_generator_id,plant_name,state,balancing_authority,nameplate_mw,net_summer_mw,operating_year,nrc_unit_name,nrc_match_method,epa_frs_id
+us-nuc-eia-46,46,1,Browns Ferry,AL,TVA,1281.0,1227.4,1974,Browns Ferry 1,exact_plant_and_unit,110000589355
+us-nuc-eia-46,46,2,Browns Ferry,AL,TVA,1281.0,1207.7,1975,Browns Ferry 2,exact_plant_and_unit,110000589355
+us-nuc-eia-46,46,3,Browns Ferry,AL,TVA,1292.0,1226.6,1977,Browns Ferry 3,exact_plant_and_unit,110000589355
+us-nuc-eia-204,204,1,Clinton Power Station,IL,MISO,1138.3,1082.9,1987,Clinton,exact_single_unit_plant,110042017000
+us-nuc-eia-210,210,1,Wolf Creek Generating Station,KS,SWPP,1296.3,1176.7,1985,Wolf Creek 1,exact_plant_and_unit,110000613284
+us-nuc-eia-371,371,2,Columbia Generating Station,WA,BPAT,1200.0,1151.0,1984,Columbia Generating Station,exact_single_unit_plant,110000828436
+us-nuc-eia-566,566,2,Millstone,CT,ISNE,909.9,863.4,1975,Millstone 2,exact_plant_and_unit,110017301070
+us-nuc-eia-566,566,3,Millstone,CT,ISNE,1350.0,1245.0,1986,Millstone 3,exact_plant_and_unit,110017301070
+us-nuc-eia-621,621,3,Turkey Point,FL,FPL,877.2,837.0,1972,Turkey Point 3,exact_plant_and_unit,110000914832
+us-nuc-eia-621,621,4,Turkey Point,FL,FPL,877.2,844.0,1973,Turkey Point 4,exact_plant_and_unit,110000914832
+us-nuc-eia-649,649,1,Vogtle,GA,SOCO,1215.0,1150.0,1987,Vogtle 1,exact_plant_and_unit,110064351687
+us-nuc-eia-649,649,2,Vogtle,GA,SOCO,1215.0,1152.0,1989,Vogtle 2,exact_plant_and_unit,110064351687
+us-nuc-eia-649,649,3,Vogtle,GA,SOCO,1114.0,1114.0,2023,Vogtle 3,exact_plant_and_unit,110064351687
+us-nuc-eia-649,649,4,Vogtle,GA,SOCO,1114.0,1114.0,2024,Vogtle 4,exact_plant_and_unit,110064351687
+us-nuc-eia-869,869,2,Dresden Generating Station,IL,PJM,1009.3,902.0,1970,Dresden 2,exact_plant_and_unit,110000790181
+us-nuc-eia-869,869,3,Dresden Generating Station,IL,PJM,1009.3,895.0,1971,Dresden 3,exact_plant_and_unit,110000790181
+us-nuc-eia-880,880,1,Quad Cities Generating Station,IL,PJM,1009.3,908.0,1972,Quad Cities 1,exact_plant_and_unit,110041007111
+us-nuc-eia-880,880,2,Quad Cities Generating Station,IL,PJM,1009.3,911.0,1972,Quad Cities 2,exact_plant_and_unit,110041007111
+us-nuc-eia-1715,1715,1,Palisades,MI,MISO,811.8,768.5,1972,Palisades,exact_single_unit_plant,110000733038
+us-nuc-eia-1729,1729,2,Fermi,MI,MISO,1217.0,1141.0,1988,Fermi 2,exact_plant_and_unit,110000700812
+us-nuc-eia-1922,1922,1,Monticello Nuclear Facility,MN,MISO,685.0,617.0,1971,Monticello,exact_single_unit_plant,110002320747
+us-nuc-eia-1925,1925,1,Prairie Island,MN,MISO,593.1,521.0,1974,Prairie Island 1,exact_plant_and_unit,110000835712
+us-nuc-eia-1925,1925,2,Prairie Island,MN,MISO,593.1,519.0,1974,Prairie Island 2,exact_plant_and_unit,110000835712
+us-nuc-eia-2410,2410,1,PSEG Salem Generating Station,NJ,PJM,1170.0,1145.8,1977,Salem 1,exact_plant_and_unit,110000603142
+us-nuc-eia-2410,2410,2,PSEG Salem Generating Station,NJ,PJM,1170.0,1138.9,1981,Salem 2,exact_plant_and_unit,110000603142
+us-nuc-eia-2589,2589,1,Nine Mile Point Nuclear Station,NY,NYIS,641.8,619.7,1969,Nine Mile Point 1,exact_plant_and_unit,110019611115
+us-nuc-eia-2589,2589,2,Nine Mile Point Nuclear Station,NY,NYIS,1259.3,1283.4,1987,Nine Mile Point 2,exact_plant_and_unit,110019611115
+us-nuc-eia-3166,3166,2,Peach Bottom,PA,PJM,1499.4,1264.7,1974,Peach Bottom 2,exact_plant_and_unit,110005974455
+us-nuc-eia-3166,3166,3,Peach Bottom,PA,PJM,1377.0,1284.7,1974,Peach Bottom 3,exact_plant_and_unit,110005974455
+us-nuc-eia-3251,3251,2,H B Robinson,SC,CPLE,768.6,759.0,1971,Robinson 2,exact_plant_and_unit,110043805326
+us-nuc-eia-3265,3265,1,Oconee,SC,DUK,886.7,861.9,1973,Oconee 1,exact_plant_and_unit,110008561449
+us-nuc-eia-3265,3265,2,Oconee,SC,DUK,886.7,865.1,1974,Oconee 2,exact_plant_and_unit,110008561449
+us-nuc-eia-3265,3265,3,Oconee,SC,DUK,893.3,872.9,1974,Oconee 3,exact_plant_and_unit,110008561449
+us-nuc-eia-3806,3806,1,Surry,VA,PJM,847.5,838.0,1972,Surry 1,exact_plant_and_unit,110001888459
+us-nuc-eia-3806,3806,2,Surry,VA,PJM,847.5,838.0,1973,Surry 2,exact_plant_and_unit,110001888459
+us-nuc-eia-4046,4046,1,Point Beach Nuclear Plant,WI,MISO,643.0,591.3,1970,Point Beach 1,exact_plant_and_unit,110002433304
+us-nuc-eia-4046,4046,2,Point Beach Nuclear Plant,WI,MISO,643.0,598.2,1972,Point Beach 2,exact_plant_and_unit,110002433304
+us-nuc-eia-4270,4270,3,Waterford 3,LA,MISO,1199.8,1086.9,1985,Waterford 3,exact_plant_and_unit,110002042414
+us-nuc-eia-6000,6000,1,Donald C Cook,MI,PJM,1152.0,1009.0,1975,D.C. Cook 1,exact_plant_and_unit,110009598774
+us-nuc-eia-6000,6000,2,Donald C Cook,MI,PJM,1133.3,1168.0,1978,D.C. Cook 2,exact_plant_and_unit,110009598774
+us-nuc-eia-6001,6001,1,Joseph M Farley,AL,SOCO,888.2,895.0,1977,Farley 1,exact_plant_and_unit,110002447683
+us-nuc-eia-6001,6001,2,Joseph M Farley,AL,SOCO,888.2,896.0,1981,Farley 2,exact_plant_and_unit,110002447683
+us-nuc-eia-6008,6008,1,Palo Verde,AZ,SRP,1403.2,1311.0,1986,Palo Verde 1,exact_plant_and_unit,110025721342
+us-nuc-eia-6008,6008,2,Palo Verde,AZ,SRP,1403.2,1314.0,1986,Palo Verde 2,exact_plant_and_unit,110025721342
+us-nuc-eia-6008,6008,3,Palo Verde,AZ,SRP,1403.2,1312.0,1988,Palo Verde 3,exact_plant_and_unit,110025721342
+us-nuc-eia-6011,6011,1,Calvert Cliffs Nuclear Power Plant,MD,PJM,918.0,884.2,1975,Calvert Cliffs 1,exact_plant_and_unit,110070733602
+us-nuc-eia-6011,6011,2,Calvert Cliffs Nuclear Power Plant,MD,PJM,932.4,861.0,1977,Calvert Cliffs 2,exact_plant_and_unit,110070733602
+us-nuc-eia-6014,6014,1,Brunswick Nuclear,NC,CPLE,1001.6,938.0,1977,Brunswick 1,exact_plant_and_unit,110018698694
+us-nuc-eia-6014,6014,2,Brunswick Nuclear,NC,CPLE,1001.6,932.0,1975,Brunswick 2,exact_plant_and_unit,110018698694
+us-nuc-eia-6015,6015,1,Harris (NC),NC,CPLE,950.9,964.0,1987,Harris 1,exact_plant_and_unit,110018686885
+us-nuc-eia-6020,6020,1,Perry,OH,PJM,1311.6,1240.0,1987,Perry 1,exact_plant_and_unit,110000840458
+us-nuc-eia-6022,6022,1,Braidwood Generation Station,IL,PJM,1224.9,1183.0,1988,Braidwood 1,exact_plant_and_unit,110017300570
+us-nuc-eia-6022,6022,2,Braidwood Generation Station,IL,PJM,1224.9,1149.3,1988,Braidwood 2,exact_plant_and_unit,110017300570
+us-nuc-eia-6023,6023,1,Byron Generating Station,IL,PJM,1224.9,1164.0,1985,Byron 1,exact_plant_and_unit,110000845701
+us-nuc-eia-6023,6023,2,Byron Generating Station,IL,PJM,1224.9,1136.0,1987,Byron 2,exact_plant_and_unit,110000845701
+us-nuc-eia-6026,6026,1,LaSalle Generating Station,IL,PJM,1170.0,1130.5,1984,LaSalle 1,exact_plant_and_unit,110037151293
+us-nuc-eia-6026,6026,2,LaSalle Generating Station,IL,PJM,1170.0,1133.9,1984,LaSalle 2,exact_plant_and_unit,110037151293
+us-nuc-eia-6036,6036,1,Catawba,SC,DUK,1205.1,1160.0,1985,Catawba 1,exact_plant_and_unit,110000702017
+us-nuc-eia-6036,6036,2,Catawba,SC,DUK,1205.1,1150.1,1986,Catawba 2,exact_plant_and_unit,110000702017
+us-nuc-eia-6038,6038,1,McGuire,NC,DUK,1220.3,1158.0,1981,McGuire 1,exact_plant_and_unit,110000800170
+us-nuc-eia-6038,6038,2,McGuire,NC,DUK,1220.3,1157.6,1984,McGuire 2,exact_plant_and_unit,110000800170
+us-nuc-eia-6040,6040,1,Beaver Valley,PA,PJM,923.4,907.0,1976,Beaver Valley 1,exact_plant_and_unit,110007801227
+us-nuc-eia-6040,6040,2,Beaver Valley,PA,PJM,923.4,901.0,1987,Beaver Valley 2,exact_plant_and_unit,110007801227
+us-nuc-eia-6045,6045,1,St Lucie,FL,FPL,1080.0,981.0,1976,Saint Lucie 1,exact_plant_and_unit,110006645247
+us-nuc-eia-6045,6045,2,St Lucie,FL,FPL,1080.0,987.0,1983,Saint Lucie 2,exact_plant_and_unit,110006645247
+us-nuc-eia-6051,6051,1,Edwin I Hatch,GA,SOCO,924.0,876.0,1975,Hatch 1,exact_plant_and_unit,110007482759
+us-nuc-eia-6051,6051,2,Edwin I Hatch,GA,SOCO,924.0,883.0,1979,Hatch 2,exact_plant_and_unit,110007482759
+us-nuc-eia-6072,6072,1,Grand Gulf,MS,MISO,1440.0,1396.7,1985,Grand Gulf 1,exact_plant_and_unit,110007109547
+us-nuc-eia-6099,6099,1,Diablo Canyon,CA,CISO,1159.0,1122.0,1985,Diablo Canyon 1,exact_plant_and_unit,110018998450
+us-nuc-eia-6099,6099,2,Diablo Canyon,CA,CISO,1164.0,1118.0,1986,Diablo Canyon 2,exact_plant_and_unit,110018998450
+us-nuc-eia-6103,6103,1,TalenEnergy Susquehanna,PA,PJM,1266.0,1247.0,1983,Susquehanna 1,exact_plant_and_unit,110028048869
+us-nuc-eia-6103,6103,2,TalenEnergy Susquehanna,PA,PJM,1266.0,1247.0,1985,Susquehanna 2,exact_plant_and_unit,110028048869
+us-nuc-eia-6105,6105,1,Limerick,PA,PJM,1138.5,1119.7,1986,Limerick 1,exact_plant_and_unit,110007008512
+us-nuc-eia-6105,6105,2,Limerick,PA,PJM,1138.5,1122.1,1990,Limerick 2,exact_plant_and_unit,110007008512
+us-nuc-eia-6110,6110,1,James A Fitzpatrick,NY,NYIS,883.3,844.0,1976,FitzPatrick,exact_single_unit_plant,110000762023
+us-nuc-eia-6115,6115,1,Seabrook,NH,ISNE,1242.0,1247.0,1990,Seabrook 1,exact_plant_and_unit,110001123061
+us-nuc-eia-6118,6118,1,PSEG Hope Creek Generating Station,NJ,PJM,1290.7,1174.2,1986,Hope Creek 1,exact_plant_and_unit,110069998645
+us-nuc-eia-6122,6122,1,R E Ginna Nuclear Power Plant,NY,NYIS,614.0,578.8,1970,Ginna,exact_single_unit_plant,110000616192
+us-nuc-eia-6127,6127,1,V C Summer,SC,SCEG,1029.6,977.2,1984,Summer,exact_single_unit_plant,110043582272
+us-nuc-eia-6145,6145,1,Comanche Peak,TX,ERCO,1215.0,1205.0,1990,Comanche Peak 1,exact_plant_and_unit,110001143227
+us-nuc-eia-6145,6145,2,Comanche Peak,TX,ERCO,1215.0,1195.0,1993,Comanche Peak 2,exact_plant_and_unit,110001143227
+us-nuc-eia-6149,6149,1,Davis Besse,OH,PJM,925.2,894.0,1977,Davis-Besse,exact_single_unit_plant,110009489017
+us-nuc-eia-6152,6152,1,Sequoyah,TN,TVA,1220.5,1152.0,1981,Sequoyah 1,exact_plant_and_unit,110000589970
+us-nuc-eia-6152,6152,2,Sequoyah,TN,TVA,1220.5,1125.7,1982,Sequoyah 2,exact_plant_and_unit,110000589970
+us-nuc-eia-6153,6153,1,Callaway,MO,MISO,1235.8,1190.0,1984,Callaway,exact_single_unit_plant,110017986759
+us-nuc-eia-6168,6168,1,North Anna,VA,PJM,979.7,948.0,1978,North Anna 1,exact_plant_and_unit,110001891114
+us-nuc-eia-6168,6168,2,North Anna,VA,PJM,979.7,944.0,1980,North Anna 2,exact_plant_and_unit,110001891114
+us-nuc-eia-6251,6251,1,South Texas Project,TX,ERCO,1354.3,1300.0,1988,South Texas 1,exact_plant_and_unit,110041726308
+us-nuc-eia-6251,6251,2,South Texas Project,TX,ERCO,1354.3,1280.0,1989,South Texas 2,exact_plant_and_unit,110041726308
+us-nuc-eia-6462,6462,1,River Bend,LA,MISO,1035.9,968.3,1986,River Bend Station 1,exact_plant_and_unit,110006020402
+us-nuc-eia-7722,7722,1,Watts Bar Nuclear Plant,TN,TVA,1269.9,1123.0,1996,Watts Bar 1,exact_plant_and_unit,110006887173
+us-nuc-eia-7722,7722,2,Watts Bar Nuclear Plant,TN,TVA,1269.9,1122.0,2016,Watts Bar 2,exact_plant_and_unit,110006887173
+us-nuc-eia-8011,8011,1,Crane Clean Energy Center,PA,PJM,980.8,802.8,1974,,unmatched,110006646415
+us-nuc-eia-8036,8036,1,Cooper Nuclear Station,NE,SWPP,801.0,768.5,1974,Cooper,exact_single_unit_plant,110037978935
+us-nuc-eia-8055,8055,1,Arkansas Nuclear One,AR,MISO,902.5,825.5,1974,Arkansas Nuclear 1,exact_plant_and_unit,110028034721
+us-nuc-eia-8055,8055,2,Arkansas Nuclear One,AR,MISO,942.5,981.5,1980,Arkansas Nuclear 2,exact_plant_and_unit,110028034721

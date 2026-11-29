@@ -1,0 +1,31 @@
+name: Crosswalk Correction or Unmatched Link
+description: Report a mismatched federal ID, resolve an item in unmatched_review_queue.csv, or report an ownership/status change.
+title: "[Correction] "
+labels: ["correction", "community-feedback"]
+body:
+  - type: input
+    id: opa_asset_id
+    attributes:
+      label: Canonical Asset ID (`opa_asset_id`)
+      placeholder: "e.g., us-ref-tx-port-arthur-motiva"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Type of Feedback
+      options:
+        - Resolve unmatched_review_queue.csv entry
+        - Fix mismatched federal ID (EIA / EPA FRS / EPA GHGRP / NRC)
+        - Corporate ownership / operator update
+        - Facility closure, restart, or capacity correction
+        - Coordinate / PADD / balancing authority fix
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official Federal Source URL & Proposed Value
+      description: Please include a link to an official federal filing or agency page (eia.gov, epa.gov, nrc.gov, ferc.gov, phmsa.dot.gov).
+    validations:
+      required: true

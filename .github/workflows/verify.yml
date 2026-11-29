@@ -1,0 +1,21 @@
+name: Verify crosswalk integrity and tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+      - name: Verify SHA256SUMS manifest
+        run: sha256sum -c SHA256SUMS
+      - name: Run crosswalk schema and integrity tests
+        run: uv run --with openpyxl --with pandas --with pyarrow --with pytest pytest -q tests/
+      - name: Validate JSON metadata files
+        run: |
+          python3 -c "import json; json.load(open('.zenodo.json')); json.load(open('data/metadata.json')); json.load(open('data/source_manifest.json')); print('JSON metadata valid')"

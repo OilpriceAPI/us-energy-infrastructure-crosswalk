@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "sources": [
+    {
+      "name": "EIA-820 Refinery Capacity Report (2026)",
+      "agency": "U.S. EIA",
+      "url": "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx",
+      "sha256": "5b3c06f37b2924a6924e7643cc7ad529ebdb85fd6049e780f5883f88dfb17eb4"
+    },
+    {
+      "name": "EPA GHGRP Facilities (NAICS 324110, 2023)",
+      "agency": "U.S. EPA",
+      "url": "https://data.epa.gov/efservice/PUB_DIM_FACILITY/NAICS_CODE/324110/YEAR/2023/ROWS/0:500/JSON",
+      "sha256": "729181150c1f23199122ddef7d1fdb28addbcf4f4e295eac29dd25430927cbc9"
+    },
+    {
+      "name": "EIA-860M Monthly Electric Generator Inventory (Oct 2026)",
+      "agency": "U.S. EIA",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+      "sha256": "18b37ac0aeb9e78da6fb0733dc857df2ed5c8f33dc506872fac7cdd61ab98a2c"
+    },
+    {
+      "name": "NRC Daily Power Reactor Status Report (365-day)",
+      "agency": "U.S. NRC",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/powerreactorstatusforlast365days.txt",
+      "sha256": "4779f47f13c51ff69484337a8f70e87b52ff5f2c60d2a5a70251c1d9f73c03d3"
+    },
+    {
+      "name": "EPA FRS Program Facility API (EIA-860)",
+      "agency": "U.S. EPA",
+      "url": "https://data.epa.gov/efservice/FRS_PROGRAM_FACILITY/PGM_SYS_ACRNM/EIA-860",
+      "sha256": "657ef74c2b408b30a18701ee2de4ae00a975f5e66418a0f4375bc9f4f2124fe9"
+    },
+    {
+      "name": "EIA U.S. Liquefaction Capacity (2026 Q3)",
+      "agency": "U.S. EIA",
+      "url": "https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx",
+      "sha256": "c9acf6dc640b7428eb4370c9b44149df73bab5dec3b9b5f88b93c0b815142677"
+    },
+    {
+      "name": "BTU Graph Companies Directory",
+      "agency": "OilPriceAPI / BTU Graph (CC-BY-4.0)",
+      "url": "https://btugraph.com/companies.csv",
+      "sha256": "ea4a4cf08bf9c87435b7618d565cec892fd5160b0203e2071ae654490d46a5f7"
+    }
+  ]
+}

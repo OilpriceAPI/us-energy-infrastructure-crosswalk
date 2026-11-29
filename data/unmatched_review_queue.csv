@@ -1,0 +1,32 @@
+opa_asset_id,asset_class,asset_name,state,missing_registry,reason
+us-lng-la-commonwealth-lng,lng_terminal,Commonwealth LNG,LA,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-la-plaquemines-lng,lng_terminal,Plaquemines LNG,LA,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-la-woodside-louisiana-lng,lng_terminal,Woodside Louisiana LNG,LA,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-ms-gulf-lng,lng_terminal,Gulf LNG,MS,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-tx-corpus-christi,lng_terminal,Corpus Christi,TX,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-tx-freeport,lng_terminal,Freeport,TX,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-tx-port-arthur-lng,lng_terminal,Port Arthur LNG,TX,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-tx-rio-grande-lng,lng_terminal,Rio Grande LNG,TX,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-tx-texas-lng,lng_terminal,Texas LNG,TX,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-lng-us-delfin-flng,lng_terminal,Delfin FLNG,US,epa_frs_id / epa_ghgrp_id,No matching EPA GHGRP 2023 LNG facility found in same state (expected for pre-construction/offshore projects).
+us-nuc-eia-8011-u1,nuclear_unit,Crane Clean Energy Center Unit 1,PA,nrc_unit_name,Normalized stem 'CRANE CLEAN' + unit '1' not found in NRC 365-day status file.
+us-ref-ak-prudhoe-bay-conocophillips,refinery,CONOCOPHILLIPS ALASKA INC - Prudhoe Bay Refinery,AK,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-ak-prudhoe-bay-hilcorp,refinery,HILCORP NORTH SLOPE LLC - Prudhoe Bay Refinery,AK,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-ca-kern-talley,refinery,TALLEY ASPHALT PRODUCTS INC - Kern Refinery,CA,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-hi-kapolei-par,refinery,PAR HAWAII REFINING LLC - Kapolei Refinery,HI,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-la-westlake-excel,refinery,EXCEL PARALUBES - Westlake Refinery,LA,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-mn-saint-paul-flint,refinery,FLINT HILLS RESOURCES LP - Saint Paul Refinery,MN,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-ms-sandersville-hunt,refinery,HUNT SOUTHLAND REFINING CO - Sandersville Refinery,MS,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-nv-ely-foreland,refinery,FORELAND REFINING CORP - Ely Refinery,NV,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-oh-toledo-toledo,refinery,TOLEDO REFINING CO LLC - Toledo Refinery,OH,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-channelview-equistar,refinery,EQUISTAR CHEMICALS LP - Channelview Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-corpus-christi-citgo,refinery,CITGO REFINING & CHEMICAL INC - Corpus Christi Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-corpus-christi-magellan,refinery,MAGELLAN PROCESSING LP - Corpus Christi Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-corpus-christi-valero,refinery,VALERO REFINING CO TEXAS LP - Corpus Christi Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-deer-park-deer,refinery,DEER PARK REFINING LP - Deer Park Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-houston-petromax,refinery,PETROMAX REFINING CO LLC - Houston Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-mont-belvieu-enterprise,refinery,ENTERPRISE PROD TEXAS OPERATING LLC - Mont Belvieu Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-mont-belvieu-targa,refinery,TARGA DOWNSTREAM LLC - Mont Belvieu Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-tx-silsbee-trecora,refinery,TRECORA HYDROCARBONS LLC - Silsbee Refinery,TX,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-wa-ferndale-bp,refinery,BP PRODUCTS NORTH AMERICA INC - Ferndale Refinery,WA,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
+us-ref-wy-evansville-hf,refinery,HF SINCLAIR CASPER REFINING COMPANY - Evansville Refinery,WY,epa_frs_id / epa_ghgrp_id,No unambiguous EPA GHGRP (NAICS 324110) match in same state.
