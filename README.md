@@ -1,5 +1,7 @@
 # Canonical U.S. Energy Infrastructure Entity Crosswalk (`v1.0`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24665046.svg)](https://doi.org/10.5281/zenodo.24665046)
+
 A reproducible, provenance-tracked open crosswalk unifying official **U.S. federal energy infrastructure identifiers** across operable petroleum refineries, commercial nuclear power plants/units, and U.S. LNG export liquefaction terminals/trains — eliminating federal URL rot and disjoint agency primary keys.
 
 > **Open to feedback:** We built `v1.0` to be audited, criticized, and improved by energy economists, grid/emissions modelers, policy analysts, and developers. Every unresolved facility is transparently listed in [`data/unmatched_review_queue.csv`](data/unmatched_review_queue.csv). Please open an [issue](https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk/issues) or PR to report a mismatch, resolve an unmatched ID, or request the next federal registry for `v1.1+` — see [CONTRIBUTING.md](CONTRIBUTING.md).

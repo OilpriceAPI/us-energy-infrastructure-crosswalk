@@ -6,6 +6,7 @@ authors:
   - name: "OilPriceAPI Research"
     affiliation: "OilPriceAPI"
 version: "1.0.0-2026.11.29"
+doi: "10.5281/zenodo.24665046"
 date-released: 2026-11-29
 url: "https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk"
 repository-code: "https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk"
