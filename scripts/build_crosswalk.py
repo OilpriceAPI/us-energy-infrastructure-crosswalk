@@ -29,6 +29,7 @@ import gzip
 import hashlib
 import io
 import json
+import math
 import pathlib
 import re
 import subprocess
@@ -42,17 +43,21 @@ from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 import openpyxl
 import pandas as pd
 
-SCHEMA_VERSION = "1.0.0"
-USER_AGENT = "OilPriceAPI-Infrastructure-Crosswalk/1.0 (+https://www.oilpriceapi.com)"
+SCHEMA_VERSION = "1.1.0"
+USER_AGENT = "OilPriceAPI-Infrastructure-Crosswalk/1.1 (+https://www.oilpriceapi.com)"
 
 EIA_820_URL = "https://www.eia.gov/petroleum/refinerycapacity/refcap26.xlsx"
 EIA_860M_URL = "https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx"
 EIA_LNG_URL = "https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx"
+EIA_PIPELINES_URL = "https://www.eia.gov/naturalgas/pipelines/EIA-StatetoStateCapacity.xlsx"
 NRC_STATUS_URL = "https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/powerreactorstatusforlast365days.txt"
+USACE_LOCKS_URL = "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Locks/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=json"
+NOAA_COOPS_URL = "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels"
 EPA_GHGRP_REF_URL = "https://data.epa.gov/efservice/PUB_DIM_FACILITY/NAICS_CODE/324110/YEAR/2023/ROWS/0:500/JSON"
 EPA_FRS_EIA860_URL_TMPL = "https://data.epa.gov/efservice/FRS_PROGRAM_FACILITY/PGM_SYS_ACRNM/EIA-860/PGM_SYS_ID/{plant_id}/JSON"
 EPA_GHGRP_LNG_URL_TMPL = "https://data.epa.gov/efservice/PUB_DIM_FACILITY/STATE/{state}/YEAR/2023/FACILITY_NAME/CONTAINING/LNG/ROWS/0:200/JSON"
 BTUGRAPH_COMPANIES_URL = "https://btugraph.com/companies.csv"
+NOAA_COASTAL_THRESHOLD_KM = 50.0
 
 STATE_NAME_TO_ABBR: Dict[str, str] = {
     "ALABAMA": "AL", "ALASKA": "AK", "ARIZONA": "AZ", "ARKANSAS": "AR", "CALIFORNIA": "CA",
@@ -906,8 +911,225 @@ def build_lng(
     return assets, train_rows, unmatched, sources
 
 
+def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6371.0088
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2.0) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2.0) ** 2
+    return 2.0 * r * math.asin(math.sqrt(a))
+
+
+def build_noaa_coops_stations(cache_dir: pathlib.Path, refresh: bool) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    raw = fetch_cached(NOAA_COOPS_URL, cache_dir / "noaa_coops_waterlevels.json", refresh=refresh)
+    data = json.loads(raw.decode("utf-8"))
+    rows: List[Dict[str, Any]] = []
+    for st in data.get("stations", []):
+        sid = str(st.get("id") or "").strip()
+        lat = st.get("lat")
+        lng = st.get("lng")
+        if not sid or lat is None or lng is None:
+            continue
+        state = str(st.get("state") or "").strip().upper() or None
+        rows.append(
+            {
+                "noaa_station_id": sid,
+                "station_name": str(st.get("name") or "").strip(),
+                "state": state,
+                "padd": STATE_TO_PADD.get(state) if state else None,
+                "latitude": float(lat),
+                "longitude": float(lng),
+                "tide_type": str(st.get("tideType") or "").strip() or None,
+                "time_zone_corr": st.get("timezonecorr"),
+                "source_agency": "U.S. NOAA (CO-OPS)",
+                "source_url": NOAA_COOPS_URL,
+            }
+        )
+    sources = [
+        {"name": "NOAA CO-OPS Water-Level Stations Directory", "agency": "U.S. NOAA", "url": NOAA_COOPS_URL, "sha256": sha256_bytes(raw)},
+    ]
+    return rows, sources
+
+
+def attach_nearest_noaa_station(assets: List[Dict[str, Any]], noaa_stations: List[Dict[str, Any]]) -> None:
+    for a in assets:
+        lat, lon = a.get("latitude"), a.get("longitude")
+        if lat is None or lon is None:
+            a["nearest_noaa_station_id"] = None
+            a["nearest_noaa_station_name"] = None
+            a["nearest_noaa_distance_km"] = None
+            continue
+        best_dist = float("inf")
+        best_st: Optional[Dict[str, Any]] = None
+        for st in noaa_stations:
+            d = haversine_km(float(lat), float(lon), st["latitude"], st["longitude"])
+            if d < best_dist:
+                best_dist = d
+                best_st = st
+        if best_st is not None and best_dist <= NOAA_COASTAL_THRESHOLD_KM:
+            a["nearest_noaa_station_id"] = best_st["noaa_station_id"]
+            a["nearest_noaa_station_name"] = best_st["station_name"]
+            a["nearest_noaa_distance_km"] = round(best_dist, 2)
+        else:
+            a["nearest_noaa_station_id"] = None
+            a["nearest_noaa_station_name"] = None
+            a["nearest_noaa_distance_km"] = None
+
+
+def build_usace_locks(cache_dir: pathlib.Path, refresh: bool) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]]]:
+    raw = fetch_cached(USACE_LOCKS_URL, cache_dir / "usace_ntad_locks.json", refresh=refresh)
+    data = json.loads(raw.decode("utf-8"))
+    rows: List[Dict[str, Any]] = []
+    used_ids: Set[str] = set()
+    for feat in data.get("features", []):
+        attr = feat.get("attributes") or {}
+        geom = feat.get("geometry") or {}
+        river_cd = str(attr.get("RIVERCD") or "").strip().upper()
+        lock_cd = str(attr.get("LOCKCD") or "").strip().upper()
+        ndc_code = str(attr.get("NDCCODE") or "").strip() or None
+        name = str(attr.get("PMSNAME") or attr.get("NAVSTR") or "").strip()
+        if not name and not ndc_code:
+            continue
+        st = str(attr.get("STATE") or "").strip().upper() or None
+        base_id = f"us-lock-{river_cd.lower()}-{lock_cd.lower()}" if (river_cd and lock_cd) else f"us-lock-{slugify(ndc_code or name)}"
+        lock_id = base_id
+        n = 2
+        while lock_id in used_ids:
+            lock_id = f"{base_id}-{n}"
+            n += 1
+        used_ids.add(lock_id)
+        rows.append(
+            {
+                "opa_lock_id": lock_id,
+                "usace_ndc_code": ndc_code,
+                "usace_river_code": river_cd or None,
+                "usace_lock_code": lock_cd or None,
+                "lock_name": name.title() if name else None,
+                "river_name": str(attr.get("RIVER") or "").strip().title() or None,
+                "river_mile": float(attr["RIVERMI"]) if attr.get("RIVERMI") is not None else None,
+                "state": st,
+                "padd": STATE_TO_PADD.get(st) if st else None,
+                "county": str(attr.get("COUNTY1") or "").strip().title() or None,
+                "town": str(attr.get("TOWN") or "").strip().title() or None,
+                "usace_district": str(attr.get("DISTRICT") or "").strip() or None,
+                "usace_division": str(attr.get("DIVISION") or "").strip() or None,
+                "chamber_length_ft": float(attr["LENGTH"]) if attr.get("LENGTH") is not None else None,
+                "chamber_width_ft": float(attr["WIDTH"]) if attr.get("WIDTH") is not None else None,
+                "year_opened": int(attr["YEAROPEN"]) if (attr.get("YEAROPEN") is not None and str(attr.get("YEAROPEN")).isdigit() and int(attr["YEAROPEN"]) > 1700) else None,
+                "status_code": str(attr.get("STATUS") or "").strip() or None,
+                "latitude": round(float(geom["y"]), 6) if geom.get("y") is not None else None,
+                "longitude": round(float(geom["x"]), 6) if geom.get("x") is not None else None,
+                "source_agency": "U.S. Army Corps of Engineers (USACE / NTAD)",
+                "source_url": USACE_LOCKS_URL,
+            }
+        )
+    sources = [
+        {"name": "USACE Official Navigation Locks Geospatial Registry", "agency": "U.S. Army Corps of Engineers", "url": USACE_LOCKS_URL, "sha256": sha256_bytes(raw)},
+    ]
+    return rows, sources
+
+
+def build_eia_interstate_pipelines(
+    cache_dir: pathlib.Path, refresh: bool, btu_lookup: Dict[str, str]
+) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], List[Dict[str, Any]]]:
+    raw = fetch_cached(EIA_PIPELINES_URL, cache_dir / "eia_state_to_state_capacity.xlsx", refresh=refresh)
+    wb = openpyxl.load_workbook(io.BytesIO(raw), read_only=True, data_only=True)
+    ws = wb["Pipeline State2State Capacity"]
+    all_rows = list(ws.iter_rows(values_only=True))
+
+    # Determine latest year dynamically
+    years = [int(r[0]) for r in all_rows[2:] if r and isinstance(r[0], (int, float))]
+    latest_year = max(years)
+
+    crossings: List[Dict[str, Any]] = []
+    by_pipe: Dict[str, Dict[str, Any]] = {}
+
+    for r in all_rows[2:]:
+        if not r or not isinstance(r[0], (int, float)) or int(r[0]) != latest_year:
+            continue
+        pipe = str(r[1] or "").strip()
+        if not pipe:
+            continue
+        reg_from = str(r[2] or "").strip() or None
+        reg_to = str(r[3] or "").strip() or None
+        st_from_raw = str(r[4] or "").strip()
+        cnty_from = str(r[5] or "").strip() or None
+        st_to_raw = str(r[6] or "").strip()
+        cnty_to = str(r[7] or "").strip() or None
+        cap = float(r[8]) if isinstance(r[8], (int, float)) else 0.0
+        if cap <= 0:
+            continue
+        st_from = STATE_NAME_TO_ABBR.get(st_from_raw.upper(), st_from_raw)
+        st_to = STATE_NAME_TO_ABBR.get(st_to_raw.upper(), st_to_raw)
+        opa_pipe_id = f"us-pipe-{slugify(pipe)}"
+
+        crossings.append(
+            {
+                "opa_pipeline_id": opa_pipe_id,
+                "eia_pipeline_name": pipe,
+                "year": latest_year,
+                "region_from": reg_from,
+                "region_to": reg_to,
+                "state_from": st_from,
+                "county_from": cnty_from,
+                "state_to": st_to,
+                "county_to": cnty_to,
+                "capacity_mmcfd": round(cap, 1),
+            }
+        )
+
+        agg = by_pipe.setdefault(
+            opa_pipe_id,
+            {
+                "opa_pipeline_id": opa_pipe_id,
+                "eia_pipeline_name": pipe,
+                "latest_year": latest_year,
+                "states": set(),
+                "regions": set(),
+                "crossings_count": 0,
+                "total_border_capacity_mmcfd": 0.0,
+            },
+        )
+        if st_from:
+            agg["states"].add(st_from)
+        if st_to:
+            agg["states"].add(st_to)
+        if reg_from and reg_from != "Intra-regional":
+            agg["regions"].add(reg_from)
+        if reg_to and reg_to != "Intra-regional":
+            agg["regions"].add(reg_to)
+        agg["crossings_count"] += 1
+        agg["total_border_capacity_mmcfd"] += cap
+
+    pipelines: List[Dict[str, Any]] = []
+    for pid, agg in sorted(by_pipe.items()):
+        states_sorted = sorted(agg["states"])
+        regions_sorted = sorted(agg["regions"])
+        btu_slug = match_btugraph_slug([agg["eia_pipeline_name"]], btu_lookup)
+        pipelines.append(
+            {
+                "opa_pipeline_id": pid,
+                "eia_pipeline_name": agg["eia_pipeline_name"],
+                "latest_year": agg["latest_year"],
+                "state_count": len(states_sorted),
+                "states_served": "; ".join(states_sorted),
+                "border_crossings_count": agg["crossings_count"],
+                "total_border_capacity_mmcfd": round(agg["total_border_capacity_mmcfd"], 1),
+                "regions_connected": "; ".join(regions_sorted) if regions_sorted else None,
+                "btugraph_company_slug": btu_slug,
+                "source_agency": "U.S. EIA (State-to-State Natural Gas Pipeline Capacity)",
+                "source_url": EIA_PIPELINES_URL,
+            }
+        )
+
+    sources = [
+        {"name": f"EIA State-to-State Natural Gas Pipeline Capacity ({latest_year})", "agency": "U.S. EIA", "url": EIA_PIPELINES_URL, "sha256": sha256_bytes(raw)},
+    ]
+    return pipelines, crossings, sources
+
+
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build U.S. Energy Infrastructure Entity Crosswalk v1.0.")
+    parser = argparse.ArgumentParser(description="Build U.S. Energy Infrastructure Entity Crosswalk v1.1.")
     parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path(__file__).resolve().parents[1])
     parser.add_argument("--refresh", action="store_true")
     args = parser.parse_args()
@@ -921,19 +1143,31 @@ def main() -> int:
     ref_assets, ref_unmatched, ref_sources = build_refineries(cache_dir, refresh=args.refresh, btu_lookup=btu_lookup)
     nuc_assets, nuc_units, nuc_unmatched, nuc_sources = build_nuclear(cache_dir, refresh=args.refresh, btu_lookup=btu_lookup)
     lng_assets, lng_trains, lng_unmatched, lng_sources = build_lng(cache_dir, refresh=args.refresh, btu_lookup=btu_lookup)
+    noaa_stations, noaa_sources = build_noaa_coops_stations(cache_dir, refresh=args.refresh)
+    usace_locks, usace_sources = build_usace_locks(cache_dir, refresh=args.refresh)
+    eia_pipes, eia_crossings, pipe_sources = build_eia_interstate_pipelines(cache_dir, refresh=args.refresh, btu_lookup=btu_lookup)
 
     all_assets = ref_assets + nuc_assets + lng_assets
+    attach_nearest_noaa_station(all_assets, noaa_stations)
     all_unmatched = ref_unmatched + nuc_unmatched + lng_unmatched
 
     assets_df = pd.DataFrame(all_assets).sort_values(["asset_class", "state", "opa_asset_id"]).reset_index(drop=True)
     nuc_units_df = pd.DataFrame(nuc_units).sort_values(["eia_plant_id", "eia_generator_id"]).reset_index(drop=True)
     lng_trains_df = pd.DataFrame(lng_trains).sort_values(["state", "terminal_name", "eia_project_name", "train"]).reset_index(drop=True)
+    noaa_df = pd.DataFrame(noaa_stations).sort_values(["state", "noaa_station_id"]).reset_index(drop=True)
+    locks_df = pd.DataFrame(usace_locks).sort_values(["state", "river_name", "opa_lock_id"]).reset_index(drop=True)
+    pipes_df = pd.DataFrame(eia_pipes).sort_values(["total_border_capacity_mmcfd", "opa_pipeline_id"], ascending=[False, True]).reset_index(drop=True)
+    crossings_df = pd.DataFrame(eia_crossings).sort_values(["eia_pipeline_name", "state_from", "state_to"]).reset_index(drop=True)
     unmatched_df = pd.DataFrame(all_unmatched).sort_values(["asset_class", "state", "opa_asset_id"]).reset_index(drop=True)
 
     outputs: List[Tuple[str, pd.DataFrame]] = [
         ("energy_assets_v1", assets_df),
         ("nuclear_units_v1", nuc_units_df),
         ("lng_trains_v1", lng_trains_df),
+        ("noaa_coops_stations_v1", noaa_df),
+        ("usace_navigation_locks_v1", locks_df),
+        ("eia_interstate_gas_pipelines_v1", pipes_df),
+        ("eia_pipeline_state_crossings_v1", crossings_df),
     ]
     artifact_files: List[pathlib.Path] = []
     for stem, df in outputs:
@@ -953,12 +1187,14 @@ def main() -> int:
         total = int(len(grp))
         with_frs = int(grp["epa_frs_id"].notna().sum())
         with_geo = int((grp["latitude"].notna() & grp["longitude"].notna()).sum())
+        with_noaa = int(grp["nearest_noaa_station_id"].notna().sum())
         with_btu = int(grp["btugraph_company_slug"].notna().sum())
         scorecard[cls] = {
             "total_facilities": total,
             "matched_epa_frs": with_frs,
             "epa_frs_match_pct": round(with_frs / total * 100.0, 1) if total else 0.0,
             "with_coordinates": with_geo,
+            "linked_noaa_coastal_station_50km": with_noaa,
             "matched_btugraph_company": with_btu,
         }
     scorecard["nuclear_units"] = {
@@ -969,8 +1205,22 @@ def main() -> int:
     scorecard["lng_trains"] = {
         "total_trains_or_phases": int(len(lng_trains_df)),
     }
+    scorecard["noaa_coops_stations"] = {
+        "total_stations": int(len(noaa_df)),
+        "coastal_facilities_linked_within_50km": int(assets_df["nearest_noaa_station_id"].notna().sum()),
+    }
+    scorecard["usace_navigation_locks"] = {
+        "total_locks": int(len(locks_df)),
+        "with_coordinates": int((locks_df["latitude"].notna() & locks_df["longitude"].notna()).sum()),
+    }
+    scorecard["eia_interstate_gas_pipelines"] = {
+        "total_active_pipelines": int(len(pipes_df)),
+        "total_state_border_crossings": int(len(crossings_df)),
+        "latest_year": int(pipes_df["latest_year"].max()) if len(pipes_df) else None,
+        "matched_btugraph_company": int(pipes_df["btugraph_company_slug"].notna().sum()),
+    }
 
-    sources = ref_sources + nuc_sources + lng_sources + [
+    sources = ref_sources + nuc_sources + lng_sources + noaa_sources + usace_sources + pipe_sources + [
         {"name": "BTU Graph Companies Directory", "agency": "OilPriceAPI / BTU Graph (CC-BY-4.0)", "url": BTUGRAPH_COMPANIES_URL, "sha256": btu_sha}
     ]
     src_path = data_dir / "source_manifest.json"
@@ -978,17 +1228,20 @@ def main() -> int:
     artifact_files.append(src_path)
 
     metadata = {
-        "dataset": "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.0)",
+        "dataset": "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.1)",
         "schema_version": SCHEMA_VERSION,
         "built_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "total_facilities": int(len(assets_df)),
+        "total_usace_locks": int(len(locks_df)),
+        "total_eia_interstate_pipelines": int(len(pipes_df)),
+        "total_noaa_coops_stations": int(len(noaa_df)),
         "unmatched_review_queue_rows": int(len(unmatched_df)),
         "coverage_scorecard": scorecard,
         "source_rights_notice": (
-            "Underlying federal registries (EIA-820, EIA-860M, EIA Liquefaction Capacity, EPA FRS, EPA GHGRP, NRC) "
-            "are U.S. government works (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no "
-            "rights in upstream agency data. OilPriceAPI's crosswalk schema, linkage classifications, documentation, "
-            "and reference scripts are released under CC-BY-4.0 and MIT."
+            "Underlying federal registries (EIA-820, EIA-860M, EIA Liquefaction Capacity, EIA State-to-State Pipeline Capacity, "
+            "EPA FRS, EPA GHGRP, NRC, USACE Navigation Locks, NOAA CO-OPS) are U.S. government works (public domain at the "
+            "source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's crosswalk schema, "
+            "linkage classifications, documentation, and reference scripts are released under CC-BY-4.0 and MIT."
         ),
     }
     meta_path = data_dir / "metadata.json"

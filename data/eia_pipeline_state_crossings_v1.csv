@@ -1,0 +1,654 @@
+opa_pipeline_id,eia_pipeline_name,year,region_from,region_to,state_from,county_from,state_to,county_to,capacity_mmcfd
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,AR,Chicot,LA,West Carroll,1315.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,AR,Chicot,MS,Washington,1430.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IA,Louisa,IL,Mercer,653.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IL,Cook,IN,Lake,1384.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IL,Mc Herny,WI,Walworth,1892.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IN,Lake,IL,Cook,1384.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IN,Spencer,KY,Daviees,915.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,IN,Elkhart,MI,Cass,1520.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Northeast,IN,Steuben,OH,Williams,1748.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Mountain,KS,Brown,NE,Richardson,693.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,KY,Daviees,IN,Spencer,1386.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,KY,Calloway,TN,Henry,915.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,LA,West Carroll,AR,Chicot,1430.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,MI,Cass,IN,Elkhart,1567.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Northeast,MI,Lawnee,OH,Fulton,100.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Canada,MI,St. Clair,Ontario,Ontario,150.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,MI,Iron,WI,Florence,860.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,MO,Harrison,IA,Decatur,680.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,MS,Washington,AR,Chicot,1315.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Midwest,MS,Marshall,TN,Fayette,1753.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Mountain,Midwest,NE,Richardson,MO,Holt,693.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Northeast,Midwest,OH,Williams,IN,Steuben,617.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Northeast,Midwest,OH,Fulton,MI,Lawnee,932.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,OK,Beaver,KS,Meade,853.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,OK,Beckham,TX,Wheeler,180.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,TN,Henry,KY,Calloway,1398.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,South Central,TN,Fayette,MS,Marshall,1540.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,South Central,Intra-regional,TX,Wheeler,OK,Roger Mills,580.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,WI,Walworth,IL,Mc Herny,700.0
+us-pipe-anr-pipeline-co,ANR Pipeline Co,2025,Midwest,Intra-regional,WI,Marinette,MI,Menominee,148.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,CT,Fairfield,NY,Putnam,275.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,CT,Windham,RI,Providence,1235.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,MA,Worcester,RI,Providence,275.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,NJ,Bergen,NY,Rockland,1625.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,NY,Putnam,CT,Fairfield,1830.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,NY,Rockland,NJ,Bergen,275.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,RI,Providence,CT,Windham,275.0
+us-pipe-algonquin-gas-trans-co,Algonquin Gas Trans Co,2025,Northeast,Intra-regional,RI,Providence,MA,Worcester,1180.0
+us-pipe-alliance-pipeline-co,Alliance Pipeline Co,2025,Midwest,Intra-regional,IA,Scott,IL,Rock Island,1875.0
+us-pipe-alliance-pipeline-co,Alliance Pipeline Co,2025,Midwest,Intra-regional,MN,Mower,IA,Mitchell,1875.0
+us-pipe-alliance-pipeline-co,Alliance Pipeline Co,2025,Mountain,Midwest,ND,Roberts,MN,Traverse,1875.0
+us-pipe-alliance-pipeline-co,Alliance Pipeline Co,2025,Canada,Mountain,Saskatchewan,Saskatchewan,ND,Renville,1875.0
+us-pipe-american-midstream-alatenn-llc,"American Midstream (AlaTenn), LLC",2025,South Central,Intra-regional,MS,Tishomingo,AL,Colbert,35.0
+us-pipe-american-midstream-alatenn-llc,"American Midstream (AlaTenn), LLC",2025,South Central,Midwest,MS,Alcorn,TN,Mcnairy,91.0
+us-pipe-american-midstream-midla,American Midstream (Midla),2025,South Central,Intra-regional,LA,Concordia,MS,Adams,70.0
+us-pipe-american-midstream-midla,American Midstream (Midla),2025,South Central,Intra-regional,MS,Wilkinson,LA,West Feliciana,70.0
+us-pipe-anaconda-gathering-system,Anaconda Gathering System,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Green Canyon 608,Gulf of America,Ship Shoal 207,550.0
+us-pipe-arkansas-oklahoma-gas-corp,Arkansas Oklahoma Gas Corp,2025,South Central,Intra-regional,AR,Le Flore,OK,Sebastian,20.0
+us-pipe-arkansas-oklahoma-gas-corp,Arkansas Oklahoma Gas Corp,2025,South Central,Intra-regional,OK,Sequoyah,AR,Sebastian,18.0
+us-pipe-b-r-pipeline-co,B-R Pipeline Co,2025,Midwest,South Central,TN,Marion,AL,Jackson,21.0
+us-pipe-bison-pipeline-llc,Bison Pipeline LLC,2025,Mountain,Intra-regional,MT,Fallon,ND,Bowman,477.0
+us-pipe-bison-pipeline-llc,Bison Pipeline LLC,2025,Mountain,Intra-regional,WY,Campbell,MT,Powder River,477.0
+us-pipe-black-marlin-pipeline-co,Black Marlin Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Galveston,163.0
+us-pipe-blue-dolphin-pipeline-co,Blue Dolphin Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Galveston Area 350,TX,Brazoria,235.0
+us-pipe-bluefield-gas-co,Bluefield Gas Co,2025,Northeast,Intra-regional,WV,Mercer,VA,Tazwell,12.0
+us-pipe-bluewater-pipeline-co,Bluewater Pipeline Co,2025,Midwest,Canada,MI,St. Clair,Ontario,Sarnia,500.0
+us-pipe-bluewater-pipeline-co,Bluewater Pipeline Co,2025,Canada,Midwest,Ontario,Sarnia,MI,St. Clair,250.0
+us-pipe-canyon-chief,Canyon Chief,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Gulf of America,Gulf of America,Main Pass 261A,500.0
+us-pipe-centra-minnesota-pipeline-inc,Centra Minnesota Pipeline Inc,2025,Midwest,Canada,MN,Lake Of The Woods,Ontario,Ontario,63.0
+us-pipe-centra-minnesota-pipeline-inc,Centra Minnesota Pipeline Inc,2025,Canada,Midwest,Manitoba,Manitoba,MN,Roseau,63.0
+us-pipe-centra-minnesota-pipeline-inc,Centra Minnesota Pipeline Inc,2025,Canada,Midwest,Ontario,Ontario,MN,Koochiching,25.0
+us-pipe-central-new-york-oil-and-gas-company,Central New York Oil and Gas Company,2025,Northeast,Intra-regional,NY,Tioga,PA,Bradford,812.0
+us-pipe-central-new-york-oil-and-gas-company,Central New York Oil and Gas Company,2025,Northeast,Intra-regional,PA,Bradford,NY,Tioga,812.0
+us-pipe-chandeleur-pipeline-co,Chandeleur Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Mobile,AL,Gulf of America,75.0
+us-pipe-chandeleur-pipeline-co,Chandeleur Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,MS,Jackson,322.0
+us-pipe-cheyenne-plains-pipeline,Cheyenne Plains Pipeline,2025,Mountain,South Central,CO,Kit Carson,KS,Sherman,820.0
+us-pipe-chinook-pipeline-co,Chinook Pipeline Co,2025,Mountain,Canada,MT,Blaine,Saskatchewan,Saskatchewan,15.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,South Central,CO,Baca,KS,Morton,463.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,South Central,CO,Baca,OK,Cimarron,514.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,Intra-regional,CO,Moffat,WY,Sweetwater,180.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,South Central,Mountain,KS,Morton,CO,Baca,340.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,South Central,Intra-regional,KS,Baca,OK,Cimarron,323.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,South Central,Mountain,OK,Cimarron,CO,Baca,200.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,South Central,Intra-regional,OK,Cimarron,TX,Sherman,284.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,South Central,Intra-regional,TX,Sherman,OK,Cimarron,200.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,Intra-regional,UT,Uintah,CO,Rio Blanco,165.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,Intra-regional,WY,Laramie,CO,Weld,625.0
+us-pipe-colorado-interstate-gas,Colorado Interstate Gas,2025,Mountain,Intra-regional,WY,Park,MT,Carbon,60.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,DE,New Castle,NJ,Gloucester,141.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Midwest,Northeast,KY,Mason,OH,Adams,57.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Midwest,Northeast,KY,Boyd,WV,Wayne,2162.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,MD,Cecil,PA,Lancaster,206.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,MD,Allegany,WV,Mineral,52.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,OH,Columbiana,PA,Beaver,7.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,OH,Gallia,WV,Mason,15.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,OH,Lawrence,WV,Wayne,1500.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Delaware,DE,New Castle,174.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Fulton,MD,Washington,104.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Northampton,NJ,Warren,423.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Pike,NY,Orange,281.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Fayette,WV,Monongalia,1285.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Greene,WV,Marshall,1500.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,PA,Washington,WV,Brooke,1095.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,VA,Fairfax,MD,Montgomery,1680.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Southeast,VA,Greenville,NC,Northampton,37.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Midwest,WV,Wayne,KY,Boyd,3050.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Midwest,WV,Mingo,KY,Martin,76.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,WV,Mineral,MD,Garret,4.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,WV,Marshall,OH,Monroe,2230.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,WV,Mason,OH,Gallia,896.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,WV,Monongalia,PA,Fayette,1275.0
+us-pipe-columbia-gas-trans-corp,Columbia Gas Trans Corp,2025,Northeast,Intra-regional,WV,Hardy,VA,Shenandoah,2644.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,Midwest,Intra-regional,KY,Macon,TN,Monroe,2545.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,South Central,Intra-regional,LA,Richland,MS,Warren,2576.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,South Central,Intra-regional,MS,Warren,LA,Richland,2823.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,South Central,Midwest,MS,Tishomingo,TN,Hardin,2268.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,Midwest,Intra-regional,TN,Monroe,KY,Macon,2317.0
+us-pipe-columbia-gulf-trans-co,Columbia Gulf Trans Co,2025,Midwest,South Central,TN,Monroe,MS,Corinth,2591.0
+us-pipe-comanche-trail-pipeline,Comanche Trail Pipeline,2025,South Central,Mexico,TX,El Paso,Mexico,Mexico,1100.0
+us-pipe-connector-pipeline-co,Connector Pipeline Co,2025,Canada,Mountain,Alberta,Alberta,MT,Glacier,20.0
+us-pipe-crossroads-pipeline-co,Crossroads Pipeline Co,2025,Midwest,Northeast,IN,De Kalb,OH,Defiance,250.0
+us-pipe-dauphin-island-gathering-system,Dauphin Island Gathering System,2025,Gulf of America,South Central,Gulf of America,Gulf of America,AL,Mobile,1100.0
+us-pipe-delfin-lng-utos-pipeline,Delfin LNG (UTOS Pipeline),2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Cameron,1040.0
+us-pipe-delta-natural-gas-co,Delta Natural Gas Co,2025,Midwest,Intra-regional,KY,Whitley,TN,Campbell,5.0
+us-pipe-destin-pipeline-co,Destin Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Viosca Knoll 900,MS,Jackson,1000.0
+us-pipe-discovery-pl-co,Discovery PL Co,2025,Gulf of America,South Central,Gulf of America,Ewing Bank 873,LA,Lafourche,750.0
+us-pipe-dominion-carolina-gas-transmission,Dominion Carolina Gas Transmission,2025,Southeast,Intra-regional,GA,Effingham,SC,Jasper,190.0
+us-pipe-dominion-carolina-gas-transmission,Dominion Carolina Gas Transmission,2025,Southeast,Intra-regional,SC,Jasper,GA,Chatham,190.0
+us-pipe-dominion-cove-point-lng-lp,Dominion Cove Point LNG LP,2025,Northeast,Intra-regional,MD,Charles,VA,Fairfax,1535.0
+us-pipe-dominion-cove-point-lng-lp,Dominion Cove Point LNG LP,2025,Northeast,Intra-regional,VA,Fairfax,MD,Charles,1257.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,MD,Washington,PA,Franklin,700.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,MD,Frederick,VA,Loudoun,622.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,NY,Allegany,PA,Potter,150.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,OH,Columbiana,PA,Beaver,560.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Franklin,MD,Washington,924.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Potter,NY,Allegany,125.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Tioga,NY,Steuben,998.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Crawford,OH,Ashtabula,595.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Beaver,OH,Columbiana,150.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,PA,Buchanan,WV,Mcdowell,245.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,VA,Loudoun,MD,Montgomery,700.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,WV,Wetzel,OH,Monroe,959.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,WV,Marshall,PA,Greene,185.0
+us-pipe-dominion-transmission-co,Dominion Transmission Co,2025,Northeast,Intra-regional,WV,Monongalia,PA,Greene,1284.0
+us-pipe-double-e-pipeline,Double E Pipeline,2025,Mountain,South Central,NM,Eddy,TX,Loving,1350.0
+us-pipe-etc-tiger-pipeline-llc,"ETC Tiger Pipeline, LLC",2025,South Central,Intra-regional,TX,Panola,LA,Caddo,1000.0
+us-pipe-east-breaks-gathering,East Breaks Gathering,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Alimos Canyon AC25,Gulf of America,HI A573,400.0
+us-pipe-east-tennessee-nat-gas-co,East Tennessee Nat Gas Co,2025,Midwest,Southeast,TN,Hamilton,GA,Catoosa,222.0
+us-pipe-east-tennessee-nat-gas-co,East Tennessee Nat Gas Co,2025,Midwest,Northeast,TN,Washington,VA,Sullivan,70.0
+us-pipe-east-tennessee-nat-gas-co,East Tennessee Nat Gas Co,2025,Northeast,Southeast,VA,Henry,NC,Rockingham,570.0
+us-pipe-east-tennessee-nat-gas-co,East Tennessee Nat Gas Co,2025,Northeast,Midwest,VA,Sullivan,TN,Washington,220.0
+us-pipe-eastern-shore-nat-gas-co,Eastern Shore Nat Gas Co,2025,Northeast,Intra-regional,DE,Sussex,MD,Dorchester,22.0
+us-pipe-eastern-shore-nat-gas-co,Eastern Shore Nat Gas Co,2025,Northeast,Intra-regional,DE,Sussex,MD,Wicomico,14.0
+us-pipe-eastern-shore-nat-gas-co,Eastern Shore Nat Gas Co,2025,Northeast,Intra-regional,MD,Cecil,DE,New Castle,206.0
+us-pipe-eastern-shore-nat-gas-co,Eastern Shore Nat Gas Co,2025,Northeast,Intra-regional,PA,Chester,DE,New Castle,80.0
+us-pipe-eastern-shore-nat-gas-co,Eastern Shore Nat Gas Co,2025,Northeast,Intra-regional,PA,Chester,MD,Cecil,206.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Pacific,AZ,Mohave,CA,San Bernardino,2080.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Pacific,AZ,LaPaz,CA,Riverside,2424.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Mexico,AZ,Cochise,Mexico,Sonora,503.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Mexico,AZ,Santa Cruz,Mexico,Sonora,9.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Intra-regional,CO,Laplata,NM,San Juan,790.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Intra-regional,NM,Hidalgo,AZ,Cochise,2672.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,Intra-regional,NM,Mckinley,AZ,Apache,2247.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,South Central,NM,Lea,TX,Yoakum,700.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,Mountain,South Central,NM,Eddy,TX,Winkler,159.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,South Central,Intra-regional,OK,Beckham,TX,Wheeler,250.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,South Central,Mexico,TX,El Paso,Mexico,Chihuahua,910.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,South Central,Mountain,TX,El Paso,NM,Dona Ana,2822.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,South Central,Mountain,TX,Yoakum,NM,Lea,700.0
+us-pipe-el-paso-nat-gas-co,El Paso Nat Gas Co,2025,South Central,Intra-regional,TX,Wheeler,OK,Roger Mills,152.0
+us-pipe-empire-pipeline-inc,Empire Pipeline Inc,2025,Northeast,Canada,NY,Erie,Ontario,Ontario,650.0
+us-pipe-empire-pipeline-inc,Empire Pipeline Inc,2025,Canada,Northeast,Ontario,Ontario,NY,Erie,750.0
+us-pipe-empire-pipeline-inc,Empire Pipeline Inc,2025,Northeast,Intra-regional,PA,Tioga,NY,Steuben,650.0
+us-pipe-encana-pipeline-ltd,EnCana Pipeline Ltd,2025,Canada,Mountain,Alberta,Alberta,MT,Toole,100.0
+us-pipe-encana-pipeline-ltd,EnCana Pipeline Ltd,2025,Mountain,Canada,MT,Toole,Saskatchewan,Saskatchewan,6.0
+us-pipe-encana-pipeline-ltd,EnCana Pipeline Ltd,2025,Canada,Mountain,Saskatchewan,Saskatchewan,MT,Phillips,10.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,AR,Columbia,LA,Webster,156.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Midwest,AR,Benton,MO,Mc Donald,100.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,AR,Miller,TX,Bowie,150.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,LA,Webster,AR,Columbia,135.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,LA,Caddo,TX,Harrison,25.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,Midwest,South Central,MO,Mc Donald,AR,Benton,25.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Midwest,MS,De Soto,TN,Shelby,25.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,OK,Le Flore,AR,Sebastian,1786.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,OK,Kay,KS,Sumner,40.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,OK,Roger Mills,TX,Hemphill,512.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,Midwest,South Central,TN,Shelby,AR,Crittenden,25.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,TX,Panola,LA,Caddo,2087.0
+us-pipe-enable-gas-transmission-llc,"Enable Gas Transmission, LLC",2025,South Central,Intra-regional,TX,Wheeler,OK,Beckham,100.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,South Central,Intra-regional,AR,Ashley,LA,Morehouse,550.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,South Central,Midwest,AR,Clay,MO,Ripley,730.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,Midwest,Intra-regional,IL,St. Clair,MO,St Louis,870.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,South Central,Intra-regional,LA,Morehouse,AR,Ashley,730.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,Midwest,Intra-regional,MO,St Louis,IL,St Clair,715.0
+us-pipe-enable-mississippi-river-transmission-llc,"Enable Mississippi River Transmission, LLC",2025,South Central,Intra-regional,TX,Harrison,LA,Caddo,85.0
+us-pipe-encinal-gathering-ltd,Encinal Gathering Ltd.,2025,Mexico,South Central,Mexico,Tamaulipas,TX,Webb,60.0
+us-pipe-encinal-gathering-ltd,Encinal Gathering Ltd.,2025,South Central,Mexico,TX,Webb,Mexico,Tamaulipas,60.0
+us-pipe-equitrans-inc,Equitrans Inc,2025,Northeast,Intra-regional,PA,Greene,WV,Monongalia,670.0
+us-pipe-equitrans-inc,Equitrans Inc,2025,Northeast,Intra-regional,WV,Wetzel,OH,Monroe,1150.0
+us-pipe-equitrans-inc,Equitrans Inc,2025,Northeast,Intra-regional,WV,Monongalia,PA,Greene,334.0
+us-pipe-equitrans-inc,Equitrans Inc,2025,Northeast,Intra-regional,WV,Wetzel,PA,Greene,600.0
+us-pipe-fayetteville-express-pipeline,Fayetteville Express Pipeline,2025,South Central,Intra-regional,AR,Phillips,MS,Coahoma,2000.0
+us-pipe-ferndale-p-l-co,Ferndale P L Co,2025,Canada,Pacific,British Columbia,British Columbia,WA,Whatcom,105.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Southeast,AL,Escambia,FL,Santa Rosa,3235.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,AL,Mobile,MS,Greene,75.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,LA,Washington,MS,Pearl River,1300.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,LA,Calcasieu,TX,Orange,275.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,MS,Greene,AL,Mobile,2127.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,MS,Pearl River,LA,Washington,75.0
+us-pipe-florida-gas-trans-co,Florida Gas Trans Co,2025,South Central,Intra-regional,TX,Orange,LA,Calcasieu,320.0
+us-pipe-gas-transmission-northwest,Gas Transmission Northwest,2025,Canada,Mountain,British Columbia,Alberta,ID,Boundary,2891.0
+us-pipe-gas-transmission-northwest,Gas Transmission Northwest,2025,Mountain,Pacific,ID,Kootenai,WA,Spokane,2711.0
+us-pipe-gas-transmission-northwest,Gas Transmission Northwest,2025,Pacific,Intra-regional,OR,Klamath,CA,Modoc,2071.0
+us-pipe-gas-transmission-northwest,Gas Transmission Northwest,2025,Pacific,Intra-regional,WA,Walla Walla,OR,Umatilla,2281.0
+us-pipe-gas-transport-inc,Gas Transport Inc,2025,Northeast,Intra-regional,WV,Wood,OH,Washington,30.0
+us-pipe-golden-pass-pipeline,Golden Pass Pipeline,2025,South Central,Intra-regional,TX,Orange,LA,Calcasieu,2500.0
+us-pipe-granite-state-gas-trans-inc,Granite State Gas Trans Inc,2025,Northeast,Intra-regional,MA,Essex,NH,Rockingham,31.0
+us-pipe-granite-state-gas-trans-inc,Granite State Gas Trans Inc,2025,Northeast,Intra-regional,ME,York,NH,Rockingham,31.0
+us-pipe-granite-state-gas-trans-inc,Granite State Gas Trans Inc,2025,Northeast,Intra-regional,NH,Rockingham,ME,York,31.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Canada,MI,Chippewa,Ontario,Ontario,317.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Canada,MI,St. Clair,Ontario,Ontario,1482.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Intra-regional,MI,Gogebic,WI,Iron,2226.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Canada,MN,Kittson,Manitoba,Manitoba,713.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Intra-regional,MN,St Louis,WI,Douglas,2226.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Canada,Midwest,Manitoba,Manitoba,MN,Kittson,2412.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Canada,Midwest,Ontario,Ontario,MI,St. Clair,1482.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Intra-regional,WI,Iron,MI,Gogebic,2226.0
+us-pipe-great-lakes-gas-trans-ltd,Great Lakes Gas Trans Ltd,2025,Midwest,Intra-regional,WI,Douglas,MN,St Louis,2226.0
+us-pipe-guarden-banks-pipeline,Guarden Banks Pipeline,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Guarden Banks 128A,Gulf of America,South Marsh Island 76,1000.0
+us-pipe-guardian-pipeline-co,Guardian Pipeline Co,2025,Midwest,Intra-regional,IL,Mchenry,WI,Walworth,1287.0
+us-pipe-gulf-crossing-pipeline,Gulf Crossing Pipeline,2025,South Central,Intra-regional,OK,Bryan,TX,Lamar,1726.0
+us-pipe-gulf-crossing-pipeline,Gulf Crossing Pipeline,2025,South Central,Intra-regional,TX,Cass,LA,Caddo,1726.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Southeast,AL,Baldwin,FL,Escambia,190.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,AL,Mobile,MS,George,200.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,LA,Madison,MS,Warren,2346.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,LA,St. Tammany,MS,Hancock,950.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,LA,Sabine,TX,Sabine,575.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,LA,Caddo,TX,Harrison,20.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,MS,Clarke,AL,Choctaw,1272.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,MS,George,AL,Mobile,611.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,MS,Jackson,AL,Mobile,1200.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,MS,Hancock,LA,St. Tammany,310.0
+us-pipe-gulf-south-pipeline-co,Gulf South Pipeline Co,2025,South Central,Intra-regional,TX,Panola,LA,De Soto,3203.0
+us-pipe-gulf-states-transmission-corp,Gulf States Transmission Corp,2025,South Central,Intra-regional,TX,Harrison,LA,Caddo,155.0
+us-pipe-gulfstream-natural-gas-system-via-the-gulf-of-america,Gulfstream Natural Gas System (via the Gulf of America),2025,South Central,Southeast,AL,Mobile,FL,Manatee,1435.0
+us-pipe-havre-pipeline-co,Havre Pipeline Co,2025,Mountain,Canada,MT,Blaine,Saskatchewan,Saskatchewan,60.0
+us-pipe-high-island-offshore-sys,High Island Offshore Sys,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,High Island South,Gulf of America,WC167,500.0
+us-pipe-high-point-gas-transmission,High Point Gas Transmission,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Plaquemines,650.0
+us-pipe-houston-pipeline-co,Houston Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Kleberg,230.0
+us-pipe-houston-pipeline-co,Houston Pipeline Co,2025,South Central,Mexico,TX,Hidalgo,Mexico,Reynosa,140.0
+us-pipe-impulsora-pipeline,Impulsora Pipeline,2025,South Central,Mexico,TX,Webb,Mexico,Mexico,600.0
+us-pipe-independence-trail,Independence Trail,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Mississippi Canyon 920,Gulf of America,West Delta 68,1000.0
+us-pipe-interenergy-sheffield-pipeline,Interenergy Sheffield Pipeline,2025,Canada,Mountain,Saskatchewan,Saskatchewan,ND,Burke,3.0
+us-pipe-international-paper-pipeline,International Paper Pipeline,2025,South Central,Intra-regional,LA,Concorde,MS,Adams,15.0
+us-pipe-interstate-power-co,Interstate Power Co,2025,Midwest,Intra-regional,IA,Clinton,IL,Carroll,75.0
+us-pipe-interstate-power-co,Interstate Power Co,2025,Midwest,Intra-regional,IL,Carroll,IA,Clinton,75.0
+us-pipe-iroquois-pipeline-co,Iroquois Pipeline Co,2025,Northeast,Intra-regional,CT,New Haven,NY,Suffolk,620.0
+us-pipe-iroquois-pipeline-co,Iroquois Pipeline Co,2025,Northeast,Intra-regional,NY,Dutchess,CT,Litchfield,866.0
+us-pipe-iroquois-pipeline-co,Iroquois Pipeline Co,2025,Canada,Northeast,Ontario,Ontario,NY,St Lawrence,1150.0
+us-pipe-ko-transmission-co,KO Transmission Co,2025,Midwest,Northeast,KY,Campbell,OH,Hamilton,219.0
+us-pipe-ko-transmission-co,KO Transmission Co,2025,Northeast,Midwest,OH,Hamilton,KY,Campbell,219.0
+us-pipe-kpc-pipeline-llc,"KPC Pipeline, LLC",2025,South Central,Midwest,KS,Wyandotte,MO,Jackson,50.0
+us-pipe-kpc-pipeline-llc,"KPC Pipeline, LLC",2025,South Central,Intra-regional,OK,Osage,KS,Cowley,50.0
+us-pipe-kelso-beaver-pipeline-co,Kelso-Beaver Pipeline Co,2025,Pacific,Intra-regional,WA,Cowlitz,OR,Columbia,200.0
+us-pipe-kern-river-gas-trans-co,Kern River Gas Trans Co,2025,Mountain,Pacific,NV,Clark,CA,San Bernardino,2146.0
+us-pipe-kern-river-gas-trans-co,Kern River Gas Trans Co,2025,Mountain,Intra-regional,UT,Washington,NV,Lincoln,2445.0
+us-pipe-kern-river-gas-trans-co,Kern River Gas Trans Co,2025,Mountain,Intra-regional,WY,Uinta,UT,Summit,2276.0
+us-pipe-kinder-morgan-border-pipeline-lp,Kinder Morgan Border Pipeline LP,2025,Mexico,South Central,Mexico,Tamaulipas,TX,Hidalgo,300.0
+us-pipe-kinder-morgan-border-pipeline-lp,Kinder Morgan Border Pipeline LP,2025,South Central,Mexico,TX,Hidalgo,Mexico,Tamaulipas,450.0
+us-pipe-kinder-morgan-texas-pipeline-co,Kinder-Morgan Texas Pipeline Co,2025,South Central,Mexico,TX,Starr,Mexico,Tamaulipas,640.0
+us-pipe-kinetica-partners-llc,"Kinetica Partners, LLC",2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Cameron,1919.0
+us-pipe-kinetica-partners-llc,"Kinetica Partners, LLC",2025,Gulf of America,South Central,Gulf of America,Main Pass 27,LA,Plaquemines,3217.0
+us-pipe-manta-ray-gathering,Manta Ray Gathering,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Green Canyon-Ship Shoal,Gulf of America,Ship Shoal 207,800.0
+us-pipe-marion-natural-gas-system-co,Marion Natural Gas System Co,2025,Midwest,South Central,TN,Marion,AL,Jackson,10.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Northeast,Intra-regional,MA,Essex,NH,Rockingham,846.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Northeast,Intra-regional,ME,York,NH,Rockingham,896.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Northeast,Canada,ME,Washington,New Brunswick,New Brunswick,926.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Northeast,Intra-regional,NH,Rockingham,MA,Essex,846.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Northeast,Intra-regional,NH,Rockingham,ME,York,896.0
+us-pipe-maritimes-northeast-pl-co,Maritimes/Northeast PL Co,2025,Canada,Northeast,New Brunswick,New Brunswick,ME,Washington,833.0
+us-pipe-midcontinent-express-pipeline-llc,Midcontinent Express Pipeline LLC,2025,South Central,Intra-regional,LA,Madison,MS,Warren,1533.0
+us-pipe-midcontinent-express-pipeline-llc,Midcontinent Express Pipeline LLC,2025,South Central,Intra-regional,MS,Clarke,AL,Choctaw,1533.0
+us-pipe-midcontinent-express-pipeline-llc,Midcontinent Express Pipeline LLC,2025,South Central,Intra-regional,OK,Bryan,TX,Fannin,1833.0
+us-pipe-midcontinent-express-pipeline-llc,Midcontinent Express Pipeline LLC,2025,South Central,Intra-regional,TX,Cass,LA,Caddo,1833.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,IL,Clark,IN,Vigo,715.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,IN,Vigo,IL,Clark,500.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,IN,Spencer,KY,Davees,350.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,KY,Davees,IN,Spencer,664.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,KY,Simpson,TN,Sumner,350.0
+us-pipe-midwestern-gas-trans-co,Midwestern Gas Trans Co,2025,Midwest,Intra-regional,TN,Sumner,KY,Simpson,665.0
+us-pipe-mississippi-canyon-gas-pl-co,Mississippi Canyon Gas PL Co,2025,Gulf of America,South Central,Gulf of America,West Delta 143,LA,Plaquemines,800.0
+us-pipe-missouri-interstate-pipeline-co,Missouri Interstate Pipeline Co,2025,Midwest,Intra-regional,IL,Madison,MO,St Charles,20.0
+us-pipe-mobile-bay-producers,Mobile Bay Producers,2025,Gulf of America,South Central,Gulf of America,Gulf of America,AL,Mobile,600.0
+us-pipe-mohave-pipeline-co,Mohave Pipeline Co,2025,Mountain,Pacific,AZ,Mohave,CA,San Bernardino,400.0
+us-pipe-mountain-valley-pipeline,Mountain Valley Pipeline,2025,Northeast,Intra-regional,WV,Wetzel,VA,Pittsylvania,2000.0
+us-pipe-mustang-island,Mustang Island,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Nueces,200.0
+us-pipe-net-mexico-pipeline,NET Mexico Pipeline,2025,South Central,Mexico,TX,Nueces,Mexico,Rio Grande,2100.0
+us-pipe-nexus-pipeline,NEXUS Pipeline,2025,Northeast,Midwest,OH,Fulton,MI,Lenawee,1500.0
+us-pipe-noark-pipeline-system,NOARK Pipeline System,2025,South Central,Midwest,AR,Clay,MO,Dunklin,33.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Midwest,AR,Clay,MO,Butler,1574.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,AR,Miller,TX,Cass,760.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,AR,Miller,TX,Cass,600.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Jefferson,150.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,Intra-regional,IA,Muscatine,IL,Rock Island,1777.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,Intra-regional,IL,Cook,IN,Lake,710.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,Intra-regional,IL,Jackson,MO,Perry,760.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,Intra-regional,IL,Mchenry,WI,Kenosha,55.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Mountain,KS,Washington,NE,Jefferson,1224.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,KS,Meade,OK,Beaver,300.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,LA,Cameron,TX,Jefferson,140.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,South Central,MO,Butler,AR,Clay,760.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Midwest,Intra-regional,MO,Perry,IL,Jackson,1650.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Mountain,Midwest,NE,Cass,IA,Mills,1389.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,Mountain,South Central,NM,Roosevelt,TX,Cochran,656.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,OK,Beaver,KS,Meade,1202.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,OK,Beaver,TX,Ochiltree,1390.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,TX,Cass,AR,Miller,1805.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,TX,Jefferson,LA,Cameron,996.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Mountain,TX,Cochran,NM,Roosevelt,550.0
+us-pipe-nat-gas-p-l-co-of-america,Nat Gas P L Co Of America,2025,South Central,Intra-regional,TX,Wheeler,OK,Beckham,1433.0
+us-pipe-national-fuel-gas-supply-co,National Fuel Gas Supply Co,2025,Northeast,Intra-regional,NY,Allegany,PA,Potter,368.0
+us-pipe-national-fuel-gas-supply-co,National Fuel Gas Supply Co,2025,Northeast,Intra-regional,NY,Steuben,PA,Potter,116.0
+us-pipe-national-fuel-gas-supply-co,National Fuel Gas Supply Co,2025,Northeast,Intra-regional,PA,McKean,NY,Cattaraugus,50.0
+us-pipe-national-fuel-gas-supply-co,National Fuel Gas Supply Co,2025,Northeast,Intra-regional,PA,Potter,NY,Allegany,621.0
+us-pipe-national-fuel-gas-supply-co,National Fuel Gas Supply Co,2025,Northeast,Intra-regional,PA,Potter,NY,Steuben,116.0
+us-pipe-nautilus-pipeline-co,Nautilus Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Ship Shoal 207,LA,St. Mary,600.0
+us-pipe-nora-transmission-co,Nora Transmission Co,2025,Midwest,Northeast,KY,Pike,VA,Wise,50.0
+us-pipe-norse-pipeline-co,Norse Pipeline Co,2025,Northeast,Intra-regional,NY,Chautauqua,PA,Warren,2.0
+us-pipe-norse-pipeline-co,Norse Pipeline Co,2025,Northeast,Intra-regional,PA,Warren,NY,Chautauqua,10.0
+us-pipe-north-baja-pipeline-co,North Baja Pipeline Co,2025,Mountain,Pacific,AZ,La Paz,CA,Riverside,995.0
+us-pipe-north-baja-pipeline-co,North Baja Pipeline Co,2025,Pacific,Mountain,CA,NULL,AZ,La Paz,81.0
+us-pipe-north-baja-pipeline-co,North Baja Pipeline Co,2025,Pacific,Mountain,CA,Riverside,AZ,La Paz,614.0
+us-pipe-north-baja-pipeline-co,North Baja Pipeline Co,2025,Pacific,Mexico,CA,Imperial,Mexico,Baja California,995.0
+us-pipe-north-baja-pipeline-co,North Baja Pipeline Co,2025,Mexico,Pacific,Mexico,Baja California,CA,Riverside,614.0
+us-pipe-north-country-p-l-co,North Country P L Co,2025,Canada,Northeast,Ontario,Ontario,NY,Franklin,56.0
+us-pipe-north-shore-gas-co,North Shore Gas Co,2025,Midwest,Intra-regional,IL,Lake,WI,Kenosha,40.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Midwest,Intra-regional,IA,Scott,IL,Rock Island,988.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Midwest,Intra-regional,IL,Will,IN,Lake,917.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Midwest,Intra-regional,MN,Martin,IA,Kossuth,2250.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Mountain,Intra-regional,MT,Roosevelt,ND,Williams,2180.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Mountain,Intra-regional,ND,Mcintosh,SD,Mcpherson,2375.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Mountain,Midwest,SD,Deuel,MN,Lincoln,2355.0
+us-pipe-northern-border-pipeline-co,Northern Border Pipeline Co,2025,Canada,Mountain,Saskatchewan,Saskatchewan,MT,Phillips,2373.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Intra-regional,IA,Dubuque,IL,Jo Daviess,575.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Intra-regional,IA,Worth,MN,Freeborn,1930.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Mountain,IA,Lyon,SD,Lincoln,94.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Intra-regional,IL,Jo Daviess,WI,Lafayette,335.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,South Central,Mountain,KS,Washington,NE,Jefferson,2172.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Intra-regional,MN,Chisago,WI,Burnett,310.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,Midwest,NE,Dakota,IA,Woodbury,1913.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,Intra-regional,NE,Dakota,SD,Union,125.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,South Central,NM,Lea,TX,Winkler,245.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,South Central,Intra-regional,OK,Harper,KS,Clark,1566.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,South Central,Intra-regional,OK,Roger Mills,TX,Hemphill,913.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,Midwest,SD,Lincoln,IA,Lyon,20.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,Midwest,SD,Moody,MN,Pipestone,20.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Mountain,Intra-regional,SD,Union,NE,Dakota,125.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,South Central,Intra-regional,TX,Hemphill,OK,Roger Mills,1230.0
+us-pipe-northern-natural-gas-co,Northern Natural Gas Co,2025,Midwest,Intra-regional,WI,Iron,MI,Gogebic,82.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Canada,Pacific,British Columbia,British Columbia,WA,Whatcom,1562.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,CO,Rio Blanco,UT,Uintah,308.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,ID,Owyhee,NV,Elko,158.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Pacific,ID,Payette,OR,Malheur,429.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,ID,Bear Lake,UT,Rich,298.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Pacific,Mountain,OR,Malheur,ID,Payette,561.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Pacific,Intra-regional,OR,Columbia,WA,Cowlitz,883.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,UT,San Juan,CO,San Miguel,337.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,UT,Rich,ID,Bear Lake,680.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,UT,Rich,WY,Lincoln,510.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Pacific,Canada,WA,Whatcom,British Columbia,British Columbia,51.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Pacific,Mountain,WA,Whitman,ID,Kootena,59.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Pacific,Intra-regional,WA,Cowlitz,OR,Columbia,1289.0
+us-pipe-northwest-pipeline-corp,Northwest Pipeline Corp,2025,Mountain,Intra-regional,WY,Lincoln,UT,Rich,625.0
+us-pipe-northwestern-energy-co,Northwestern Energy Co,2025,Mountain,Intra-regional,WY,Park,MT,Carbon,2.0
+us-pipe-oneok-westex-transmission,ONEOK WesTex Transmission,2025,South Central,Mexico,TX,El Paso,Mexico,Chihuahua,90.0
+us-pipe-ozark-gas-tranmission-llc,Ozark Gas Tranmission LLC,2025,South Central,Intra-regional,OK,Le Flore,AR,Sebastian,355.0
+us-pipe-pacific-interstate-offshore-co,Pacific  Interstate Offshore Co,2025,Pacific,Intra-regional,CA,Offshore Pacific,CA,Santa Barbara,60.0
+us-pipe-paiute-pipeline-co,Paiute Pipeline Co,2025,Mountain,Pacific,NV,Douglas,CA,El Dorado,43.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Midwest,Intra-regional,IL,Edgar,IN,Vermillion,1573.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Midwest,Intra-regional,IN,Vermillion,IL,Edgar,1100.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Midwest,Northeast,IN,Randolph,OH,Darke,1314.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,South Central,Mountain,KS,Morton,CO,Baca,45.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,South Central,Midwest,KS,Miami,MO,Cass,1559.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Midwest,Canada,MI,Wayne,Ontario,Ontario,150.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Midwest,Intra-regional,MO,Pike,IL,Pike,1422.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Northeast,Midwest,OH,Darke,IN,Randolph,1100.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Northeast,Midwest,OH,Preble,IN,Wayne,150.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,Northeast,Midwest,OH,Fulton,MI,Lenawee,960.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,South Central,Intra-regional,OK,Texas,KS,Morton,1395.0
+us-pipe-panhandle-eastern-p-l-co,Panhandle Eastern P L Co,2025,South Central,Intra-regional,TX,Hansford,OK,Texas,445.0
+us-pipe-panther-interstate-pipeline-energy-fish-hook,Panther Interstate Pipeline Energy Fish Hook,2025,Gulf of America,South Central,Gulf of America,High Island Area,TX,Jefferson,150.0
+us-pipe-penn-jersey-pipeline-co,Penn Jersey Pipeline Co,2025,Northeast,Intra-regional,PA,Northhampton,NJ,Warren,10.0
+us-pipe-penn-york-energy-corp,Penn York Energy Corp,2025,Northeast,Intra-regional,NY,Allegany,PA,Potter,60.0
+us-pipe-penn-york-energy-corp,Penn York Energy Corp,2025,Northeast,Intra-regional,PA,Potter,NY,Allegany,95.0
+us-pipe-peridido-norte,Peridido Norte,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Alimos Canyon,Gulf of America,East Breaks 602,300.0
+us-pipe-portland-gas-trans-co,Portland Gas Trans Co,2025,Northeast,Intra-regional,ME,Oxford,NH,Coos,251.0
+us-pipe-portland-gas-trans-co,Portland Gas Trans Co,2025,Northeast,Intra-regional,NH,Coos,ME,Oxford,432.0
+us-pipe-portland-gas-trans-co,Portland Gas Trans Co,2025,Northeast,Canada,NH,Coos,Quebec,Quebec,216.0
+us-pipe-portland-gas-trans-co,Portland Gas Trans Co,2025,Canada,Northeast,Quebec,Quebec,NH,Coos,555.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,CO,Rio Blanco,UT,Uintah,255.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,CO,Moffat,WY,Sweetwater,165.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,UT,Uintah,CO,Rio Blanco,221.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,UT,Daggett,WY,Sweetwater,354.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,WY,Sweetwater,CO,Moffat,145.0
+us-pipe-questar-p-l-co,Questar P L Co,2025,Mountain,Intra-regional,WY,Summit,UT,Uinta,1423.0
+us-pipe-questar-southern-trails-pipeline-co,Questar Southern Trails Pipeline Co,2025,Mountain,Pacific,AZ,Mohave,CA,San Bernardino,80.0
+us-pipe-questar-southern-trails-pipeline-co,Questar Southern Trails Pipeline Co,2025,Mountain,Intra-regional,NM,San Juan,AZ,Apache,87.0
+us-pipe-raton-gas-transmission-co,Raton Gas Transmission Co,2025,Mountain,Intra-regional,CO,Las Animas,NM,Colfax,10.0
+us-pipe-risberg-line,Risberg Line,2025,Northeast,Intra-regional,PA,Crawford,OH,Ashtabula,55.0
+us-pipe-roadrunner-gas-transmission-llc,Roadrunner Gas Transmission LLC,2025,South Central,Mexico,TX,El Paso,Mexico,Chihuahua,570.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,CO,Sedgwick,NE,Perkins,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,CO,Moffat,WY,Sweetwater,1400.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,CO,Weld,WY,Larimie,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Midwest,Intra-regional,IL,Edgar,IN,Vermillion,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Midwest,Intra-regional,IL,Pike,MO,Pike,2000.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Midwest,Intra-regional,IN,Vermillion,IL,Edgar,2000.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Midwest,Northeast,IN,Franklin,OH,Butler,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,South Central,Midwest,KS,Doniphan,MO,Buchanan,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Midwest,Intra-regional,MO,Pike,IL,Pike,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,NE,Kimball,CO,Logon,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,South Central,NE,Gage,KS,Marshall,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Northeast,Midwest,OH,Butler,IN,Franklin,2000.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,WY,Laramie,CO,Weld,1800.0
+us-pipe-rockies-express-pipeline,Rockies Express Pipeline,2025,Mountain,Intra-regional,WY,Laramie,NE,Kimball,1800.0
+us-pipe-rover-pipeline,Rover Pipeline,2025,Northeast,Midwest,OH,Fulton,MI,Lenawee,1620.0
+us-pipe-rover-pipeline,Rover Pipeline,2025,Northeast,Intra-regional,PA,Washington,WV,Hancock,400.0
+us-pipe-rover-pipeline,Rover Pipeline,2025,Northeast,Intra-regional,WV,Hancock,OH,Jefferson,400.0
+us-pipe-rover-pipeline,Rover Pipeline,2025,Northeast,Intra-regional,WV,Marshall,OH,Belmont,400.0
+us-pipe-rover-pipeline,Rover Pipeline,2025,Northeast,Intra-regional,WV,Wetzel,OH,Monroe,800.0
+us-pipe-ruby-pipeline-llc,Ruby Pipeline LLC,2025,Mountain,Pacific,NV,Washoe,OR,Lake,1500.0
+us-pipe-ruby-pipeline-llc,Ruby Pipeline LLC,2025,Mountain,Intra-regional,UT,Box Elder,NV,Elko,1500.0
+us-pipe-ruby-pipeline-llc,Ruby Pipeline LLC,2025,Mountain,Intra-regional,WY,Uinta,UT,Rich,1500.0
+us-pipe-sabal-trail,Sabal Trail,2025,South Central,Southeast,AL,Russell,GA,Stewart,1052.0
+us-pipe-sabal-trail,Sabal Trail,2025,Southeast,Intra-regional,GA,Lowndes,FL,Hamilton,1052.0
+us-pipe-sabine-llc,Sabine LLC,2025,South Central,Intra-regional,LA,Cameron,TX,Orange,140.0
+us-pipe-sabine-llc,Sabine LLC,2025,South Central,Intra-regional,TX,Orange,LA,Cameron,180.0
+us-pipe-san-diego-gas-electric-co,San Diego Gas & Electric Co,2025,Pacific,Mexico,CA,San Diego,Mexico,Baja Calif. Norte,400.0
+us-pipe-sea-robin-pipeline-co,Sea Robin Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Terrebonne,1455.0
+us-pipe-sea-robin-pipeline-co,Sea Robin Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Vermilion,1338.0
+us-pipe-seahawk,Seahawk,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,East Breaks 602,Gulf of America,BAA 538,360.0
+us-pipe-sendero-carlsbad-gateway,Sendero Carlsbad Gateway,2025,Mountain,South Central,NM,Eddy,TX,Culberson,400.0
+us-pipe-shoshone-pipeline-co,Shoshone Pipeline Co,2025,Mountain,Intra-regional,WY,Park,MT,Carbon,14.0
+us-pipe-sierra-production-co,Sierra Production Co,2025,Canada,Mountain,Alberta,Saskatchewan,MT,Toole,24.0
+us-pipe-sierrita-gas-pipeline,Sierrita Gas Pipeline,2025,Mountain,Mexico,AZ,Pima,Mexico,Sonora,524.0
+us-pipe-south-saskatchewan-access-pipeline,South Saskatchewan Access Pipeline,2025,Mountain,Canada,ND,Burke,Saskatchewan,Estevan,30.0
+us-pipe-southeast-supply-header-pipeline,Southeast Supply Header Pipeline,2025,South Central,Intra-regional,LA,Madison,MS,Warren,1545.0
+us-pipe-southeast-supply-header-pipeline,Southeast Supply Header Pipeline,2025,South Central,Intra-regional,MS,Jackson,AL,Mobile,1070.0
+us-pipe-southern-california-gas-co,Southern California Gas Co,2025,Pacific,Mexico,CA,Imperial,Mexico,Baja Calif. Norte,25.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,South Central,Southeast,AL,Russell,GA,Muscogee,2760.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,Southeast,Intra-regional,GA,Decatur,FL,Gadsden,646.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,Southeast,Intra-regional,GA,Richmond,SC,Aiken,454.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,Southeast,Midwest,GA,Catoosa,TN,Hamilton,151.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,South Central,Intra-regional,LA,East Carroll,MS,Issaquena,1853.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,South Central,Intra-regional,MS,Lauderdale,AL,Choctaw,3126.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,South Central,Intra-regional,MS,Clarke,LA,Plaquemines,1100.0
+us-pipe-southern-natural-gas-co,Southern Natural Gas Co,2025,South Central,Intra-regional,TX,Shelby,LA,De Soto,110.0
+us-pipe-southern-pines-energy-center,Southern Pines Energy Center,2025,South Central,Intra-regional,MS,Greene,AL,Mobile,1000.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,Mountain,South Central,CO,Yuma,KS,Cheyenne,216.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Midwest,KS,Leavenworth,MO,Platte,1270.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Mountain,KS,Brown,NE,Richardson,6.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Intra-regional,KS,Barber,OK,Woods,259.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Intra-regional,OK,Osage,KS,Cowley,401.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Intra-regional,OK,Washington,KS,Montgomery,496.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Midwest,OK,Ottawa,MO,Newton,80.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,South Central,Intra-regional,TX,Hemphill,OK,Ellis,145.0
+us-pipe-southern-star-central-gas-pl-co,Southern Star Central Gas PL Co,2025,Mountain,Intra-regional,WY,Laramie,CO,Larimer,208.0
+us-pipe-southwest-gas-transmission-co,Southwest Gas Transmission Co,2025,Mountain,Intra-regional,AZ,Mohave,NV,Clark,165.0
+us-pipe-spire-st-louis-pipeline,Spire St. Louis Pipeline,2025,Midwest,Intra-regional,IL,Jersey,MO,St. Charles,400.0
+us-pipe-st-lawrence-gas,St Lawrence Gas,2025,Canada,Northeast,Ontario,Ontario,NY,St Lawrence,62.0
+us-pipe-stingray-pipeline-co,Stingray Pipeline Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Cameron,560.0
+us-pipe-sumas-cascade-pl-co,Sumas Cascade PL Co,2025,Canada,Pacific,British Columbia,British Columbia,WA,Whatcom,120.0
+us-pipe-sumas-energy-usa-inc,Sumas Energy Usa Inc,2025,Canada,Pacific,British Columbia,British Columbia,WA,Whatcom,45.0
+us-pipe-tomcat-matagorda-gathering,TOMCAT Matagorda Gathering,2025,Gulf of America,South Central,Gulf of America,Matagorda Island,TX,Calhoun,450.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,Mountain,South Central,CO,Yuma,KS,Cheyenne,20.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,Mountain,Intra-regional,CO,Logan,NE,Cheyenne,222.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,South Central,Midwest,KS,Miami,MO,Cass,255.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,South Central,Mountain,KS,Decatur,NE,Red Wallow,210.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,South Central,Intra-regional,KS,Seward,OK,Texas,5.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,Mountain,Intra-regional,NE,Cheyenne,CO,Logan,97.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,Mountain,South Central,NE,Dundy,KS,Rawlins,40.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,South Central,Intra-regional,OK,Roger Mills,TX,Hemphill,35.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,South Central,Intra-regional,TX,Hemphill,OK,Roger Mills,135.0
+us-pipe-tallgrass-interstate-gas-transmission,Tallgrass Interstate Gas Transmission,2025,Mountain,Intra-regional,WY,Goshen,NE,Banner,120.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,AL,Lamar,MS,Lowndes,1450.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Midwest,AL,Lauderdale,TN,Wayne,1832.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,AR,Ashley,LA,Morehouse,1707.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,AR,Chicot,MS,Washington,1573.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,CT,Hartford,MA,Hampden,125.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,Northeast,KY,Greenup,OH,Scioto,1777.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,Intra-regional,KY,Simpson,TN,Sumner,2636.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,Northeast,KY,Boyd,WV,Wayne,681.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,LA,Morehouse,AR,Ashley,1581.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,LA,St Bernard,MS,Hancock,2520.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,LA,Sabine,TX,Sabine,1317.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,MA,Hampden,CT,Hartford,164.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,MA,Essex,NH,Rockingham,201.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,MA,Norfolk,RI,Providence,173.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,MS,Lowndes,AL,Lamar,1899.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,MS,Washington,AR,Chicot,1707.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Midwest,MS,Alcorn,TN,Mcnairy,2332.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Mexico,South Central,Mexico,Tamaulipas,TX,Hidalgo,215.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,NJ,Bergen,NY,Rockland,377.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,NY,Westchester,CT,Fairfield,222.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,NY,Columbia,MA,Berkshire,1169.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Canada,NY,Niagara,Ontario,Ontario,700.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Midwest,OH,Scioto,KY,Greenup,1777.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,OH,Mahoning,PA,Lawrence,1575.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Canada,Northeast,Ontario,Ontario,NY,Niagara,1297.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,PA,Pike,NJ,Sussex,1586.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,PA,Susquehanna,NJ,Passaic,115.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,PA,Erie,NY,Chautauqua,575.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,PA,Potter,NY,Steuben,655.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Intra-regional,PA,Lawrence,OH,Mahoning,1575.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,South Central,TN,Wayne,AL,Lauderdale,1753.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,Intra-regional,TN,Sumner,KY,Simpson,2771.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Midwest,South Central,TN,Mcnairy,MS,Alcorn,1500.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Intra-regional,TX,Sabine,LA,Sabine,1407.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Mexico,TX,Hidalgo,Mexico,Tamaulipas,468.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,South Central,Mexico,TX,Webb,Mexico,Tamaulipas,420.0
+us-pipe-tennessee-gas-pipeline-co,Tennessee Gas Pipeline Co,2025,Northeast,Midwest,WV,Wayne,KY,Boyd,902.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,AL,Franklin,MS,Itawamba,1820.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Midwest,AL,Lauderdale,TN,Lawrence,2308.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Midwest,AR,Clay,MO,Butler,324.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Cameron,990.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Intra-regional,IL,White,IN,Posey,400.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Northeast,IN,Randolph,OH,Darke,976.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Northeast,KY,Greenup,OH,Scioto,2066.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Intra-regional,KY,Monroe,TN,Macon,1920.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,LA,East Carroll,MS,Issaquena,2202.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,LA,Calcasieu,TX,Orange,1040.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,LA,De Soto,TX,Shelby,433.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,MD,Garrett,PA,Fayette,300.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Intra-regional,MO,Scott,IL,Alexander,300.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,MS,Itawamba,AL,Franklin,2222.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,MS,Issaquena,LA,East Carroll,1386.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Mexico,South Central,Mexico,Tamaulipas,TX,Hidalgo,350.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,NJ,Hudson,NY,Richmond,700.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,NJ,Linden,NY,Manhattan,800.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Midwest,OH,Darke,IN,Randolph,716.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Midwest,OH,Scioto,KY,Greenup,2247.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,OH,Monroe,WV,Marshall,3340.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,PA,Delaware,DE,New Castle,295.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,PA,Fayette,MD,Garrett,300.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,PA,Delaware,NJ,Gloucester,3850.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,PA,Greene,WV,Marshall,2921.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,South Central,TN,Lawrence,AL,Lauderdale,1820.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Midwest,Intra-regional,TN,Macon,KY,Monroe,2200.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,TX,Cass,AR,Miller,379.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,TX,Orange,LA,Calcasieu,746.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Intra-regional,TX,Shelby,LA,De Soto,199.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,South Central,Mexico,TX,Hidalgo,Mexico,Tamaulipas,431.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,WV,Marshall,OH,Monroe,2920.0
+us-pipe-texas-eastern-trans-corp,Texas Eastern Trans Corp,2025,Northeast,Intra-regional,WV,Marshall,PA,Greene,3225.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Intra-regional,AR,Ashley,LA,Morehouse,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Intra-regional,AR,Phillips,MS,De Soto,4810.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Vermilion,501.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,IN,Knox,IL,Crawford,44.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,IN,Jefferson,KY,Trimble,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Northeast,IN,Dearborn,OH,Hamilton,1007.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,KY,Hancock,IN,Perry,1510.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,KY,Henderson,IN,Posey,274.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,KY,Graves,TN,Weakley,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,KY,Simpson,TN,Sumner,25.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Intra-regional,LA,Morehouse,AR,Ashley,2002.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Intra-regional,MS,Washington,AR,Chicot,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Midwest,MS,De Soto,TN,Shelby,1980.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Northeast,Midwest,OH,Hamilton,IN,Dearborn,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,Intra-regional,TN,Weakley,KY,Graves,1675.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,Midwest,South Central,TN,Shelby,MS,De Soto,1042.0
+us-pipe-texas-gas-transmission-co,Texas Gas Transmission Co,2025,South Central,Intra-regional,TX,Panola,LA,Caddo,260.0
+us-pipe-tidelands-oil-gas-co,Tidelands Oil & Gas Co,2025,South Central,Mexico,TX,Maverick,Mexico,Coahuila,15.0
+us-pipe-trailblazer-pipeline-co,Trailblazer Pipeline Co,2025,Mountain,Intra-regional,CO,Sedgwick,NE,Perkins,816.0
+us-pipe-trailblazer-pipeline-co,Trailblazer Pipeline Co,2025,Mountain,Intra-regional,CO,Weld,WY,Laramie,816.0
+us-pipe-trailblazer-pipeline-co,Trailblazer Pipeline Co,2025,Mountain,Intra-regional,NE,Kimball,CO,Logan,816.0
+us-pipe-trailblazer-pipeline-co,Trailblazer Pipeline Co,2025,Mountain,Intra-regional,WY,Laramie,NE,Kimball,816.0
+us-pipe-trans-pecos-pipeline,Trans-Pecos Pipeline,2025,South Central,Mexico,TX,Presidio,Mexico,Mexico,1400.0
+us-pipe-trans-union-pipeline-co,Trans-Union Pipeline Co,2025,South Central,Intra-regional,LA,Union,AR,Clairborne,427.0
+us-pipe-transcolorado-gas-trans-co,Transcolorado Gas Trans Co,2025,Mountain,Intra-regional,CO,Laplata,NM,San Juan,692.0
+us-pipe-transcolorado-gas-trans-co,Transcolorado Gas Trans Co,2025,Mountain,Intra-regional,NM,San Juan,CO,La Plata,250.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Southeast,AL,Randolph,GA,Heard,5118.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,South Central,GA,Heard,AL,Randolph,1996.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,Intra-regional,GA,Hart,SC,Anderson,4495.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,AL,Mobile,612.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Vermillion,2644.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Kenedy,200.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Gulf of America,South Central,Gulf of America,Gulf of America,TX,Matagorda,400.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Intra-regional,LA,St Helena,MS,Amite,4052.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Intra-regional,LA,Calcasieu,TX,Orange,475.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,MD,Harford,PA,York,2100.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,MD,Montgomery,VA,Fairfax,2251.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Intra-regional,MS,Clarke,AL,Choctaw,4343.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Intra-regional,MS,Amite,LA,St Helena,1971.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,Intra-regional,NC,Cleveland,SC,Cherokee,1996.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,Northeast,NC,Rockingham,VA,Pittsylvania,3754.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,NJ,Bergen,NY,New York,1696.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,NJ,Burlington,PA,Philadelphia,1921.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,Chester,DE,New Castle,180.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,Lancaster,MD,Cecil,192.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,York,MD,Harford,2551.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,Bucks,NJ,Mercer,2017.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,Northhampton,NJ,Warren,2795.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,PA,Luzerne,NJ,Middlesex,829.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,Intra-regional,SC,Anderson,GA,Hart,1996.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Southeast,Intra-regional,SC,Cherokee,NC,Cleveland,4302.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,South Central,Intra-regional,TX,Orange,LA,Calcasieu,1174.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Intra-regional,VA,Fairfax,MD,Montgomery,2265.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Southeast,VA,Mecklenburg,NC,Warren,690.0
+us-pipe-transcontinental-gas-p-l-co,Transcontinental Gas P L Co,2025,Northeast,Southeast,VA,Pittsylvania,NC,Rockingham,2119.0
+us-pipe-transok-inc,Transok Inc,2025,South Central,Intra-regional,OK,Roger Mills,TX,Wheeler,50.0
+us-pipe-transok-inc,Transok Inc,2025,South Central,Intra-regional,TX,Hemphill,OK,Roger Mills,30.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,Mountain,Pacific,AZ,Mohave,CA,San Bernardino,1285.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,Mountain,Intra-regional,CO,La Plata,NM,San Juan,500.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,Mountain,Intra-regional,NM,Mckinlely,AZ,Apache,1226.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,Mountain,South Central,NM,Curry,TX,Parmer,795.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,South Central,Intra-regional,OK,Harper,KS,Clark,5.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,South Central,Intra-regional,OK,Texas,TX,Sherman,115.0
+us-pipe-transwestern-pipeline-co,Transwestern Pipeline Co,2025,South Central,Mountain,TX,Loving,NM,Lea,950.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,South Central,Intra-regional,AR,Chicot,MS,Washington,1598.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,IL,Vermillion,IN,Benton,745.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,IL,Vermillion,KY,Mccracken,750.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,IN,Elkhart,MI,St Joseph,739.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,KY,Mccracken,IL,Massac,1544.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,KY,Fulton,TN,Obion,750.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,South Central,Intra-regional,LA,West Carroll,AR,Chicot,1598.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,South Central,Midwest,MS,Marshall,TN,Shelby,1580.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,Intra-regional,TN,Obion,KY,Fulton,1570.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,Midwest,South Central,TN,Shelby,MS,Marshall,750.0
+us-pipe-trunkline-gas-co,Trunkline Gas Co,2025,South Central,Intra-regional,TX,Newton,LA,Beauregard,960.0
+us-pipe-tuscarora-pipeline-co,Tuscarora Pipeline Co,2025,Pacific,Mountain,CA,Sierra,NV,Washoe,177.0
+us-pipe-tuscarora-pipeline-co,Tuscarora Pipeline Co,2025,Pacific,Intra-regional,OR,Klamath,CA,Modoc,199.0
+us-pipe-union-light-heat-power,Union Light Heat & Power,2025,Midwest,Northeast,KY,Kenton,OH,Hamilton,45.0
+us-pipe-valley-crossing-pipeline,Valley Crossing Pipeline,2025,South Central,Mexico,TX,Cameron,Mexico,Veracruz,2600.0
+us-pipe-vector-pipeline-co,Vector Pipeline Co,2025,Midwest,Intra-regional,IL,Will,IN,Lake,1350.0
+us-pipe-vector-pipeline-co,Vector Pipeline Co,2025,Midwest,Intra-regional,IN,St Joseph,MI,Berrien,1350.0
+us-pipe-vector-pipeline-co,Vector Pipeline Co,2025,Midwest,Canada,MI,St. Clair,Ontario,Lambton,1560.0
+us-pipe-vector-pipeline-co,Vector Pipeline Co,2025,Canada,Midwest,Ontario,Lambton,MI,St. Clair,1350.0
+us-pipe-venice-gathering-system,Venice Gathering System,2025,Gulf of America,South Central,Gulf of America,Gulf of America,LA,Plaquemines,320.0
+us-pipe-vermont-gas-sys-inc,Vermont Gas Sys Inc,2025,Canada,Northeast,Quebec,Quebec,VT,Franklin,62.0
+us-pipe-viking-gas-transmission-co,Viking Gas Transmission Co,2025,Midwest,Mountain,MN,Polk,ND,Grand Forks,101.0
+us-pipe-viking-gas-transmission-co,Viking Gas Transmission Co,2025,Midwest,Intra-regional,MN,Chisago,WI,Polk,437.0
+us-pipe-viking-gas-transmission-co,Viking Gas Transmission Co,2025,Canada,Midwest,Manitoba,Manitoba,MN,Kittson,516.0
+us-pipe-viosca-knoll-gathering,Viosca Knoll Gathering,2025,Gulf of America,Intra-regional,Gulf of America - Deepwater,Viosca Knoll 817,Gulf of America,Viosca Knoll,600.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Midwest,Mountain,MN,Clay,ND,Cass,33.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,MT,Wibaux,ND,Golden Valley,542.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,MT,Carbon,WY,Park,275.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,MT,Fallon,WY,Sheridan,94.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,ND,Bowman,MT,Fallon,268.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,ND,Dunn,MT,Fallon,94.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,ND,Bowman,SD,Harding,54.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,SD,Harding,ND,Bowman,53.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,SD,Butte,WY,Crook,85.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Canada,Mountain,Saskatchewan,Saskatchewan,ND,Burke,46.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,WY,Park,MT,Carbon,421.0
+us-pipe-wbi-energy-transmission,WBI Energy Transmission,2025,Mountain,Intra-regional,WY,Crook,SD,Butte,27.0
+us-pipe-washington-gas-light-co,Washington Gas Light Co,2025,Northeast,Intra-regional,MD,Montgomery,DC,District Columbia,80.0
+us-pipe-washington-gas-light-co,Washington Gas Light Co,2025,Northeast,Intra-regional,VA,Arlington,DC,District Columbia,180.0
+us-pipe-west-texas-gas-co,West Texas Gas Co,2025,South Central,Mexico,TX,Maverick,Mexico,Coahuila,38.0
+us-pipe-west-texas-gas-co,West Texas Gas Co,2025,South Central,Mexico,TX,Val Verde,Mexico,Coahuila,25.0
+us-pipe-western-gas-interstate-co,Western Gas Interstate Co,2025,South Central,Intra-regional,TX,Sherman,OK,Texas,91.0
+us-pipe-westgas-interstate-gas,Westgas Interstate Gas,2025,Mountain,Intra-regional,CO,Larimer,WY,Laramie,13.0
+us-pipe-wyoming-interstate-co,Wyoming Interstate Co,2025,Mountain,Intra-regional,CO,Moffet,WY,Sweetwater,341.0
+us-pipe-wyoming-interstate-co,Wyoming Interstate Co,2025,Mountain,Intra-regional,UT,Daggett,WY,Sweetwater,586.0
+us-pipe-wyoming-interstate-co,Wyoming Interstate Co,2025,Mountain,Intra-regional,WY,Laramine,CO,Weld,2477.0

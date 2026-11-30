@@ -4,9 +4,11 @@
 
 All underlying facility records, capacities, coordinates, and agency identifiers packaged in `data/` originate from official **U.S. federal government agencies**:
 
-- **U.S. Energy Information Administration (EIA):** Form EIA-820 (Refinery Capacity Report), Form EIA-860M (Monthly Electric Generator Inventory), and U.S. Liquefaction Capacity Quarterly Workbook.
+- **U.S. Energy Information Administration (EIA):** Form EIA-820 (Refinery Capacity Report), Form EIA-860M (Monthly Electric Generator Inventory), U.S. Liquefaction Capacity Quarterly Workbook, and U.S. State-to-State Natural Gas Pipeline Capacity Workbook.
 - **U.S. Environmental Protection Agency (EPA):** Facility Registry Service (FRS) and Greenhouse Gas Reporting Program (GHGRP) via EPA Envirofacts.
 - **U.S. Nuclear Regulatory Commission (NRC):** Daily Power Reactor Status Report (rolling 365-day flat file).
+- **U.S. Army Corps of Engineers (USACE):** Official Navigation Locks Geospatial Registry (NTAD / FeatureServer).
+- **U.S. National Oceanic and Atmospheric Administration (NOAA):** CO-OPS Water-Level Stations Directory.
 
 Works authored by the U.S. federal government are in the public domain in the United States at the source (17 U.S.C. § 105). **OilPriceAPI grants no rights, permissions, or licenses in upstream federal agency data.** That public-domain status comes from the originating federal agencies, not from OilPriceAPI.
 

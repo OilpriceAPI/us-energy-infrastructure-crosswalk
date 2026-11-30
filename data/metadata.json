@@ -1,8 +1,11 @@
 {
-  "dataset": "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.0)",
-  "schema_version": "1.0.0",
-  "built_at_utc": "2026-11-29T22:48:33Z",
+  "dataset": "Canonical U.S. Energy Infrastructure Entity Crosswalk (v1.1)",
+  "schema_version": "1.1.0",
+  "built_at_utc": "2026-11-30T01:00:29Z",
   "total_facilities": 205,
+  "total_usace_locks": 234,
+  "total_eia_interstate_pipelines": 169,
+  "total_noaa_coops_stations": 303,
   "unmatched_review_queue_rows": 31,
   "coverage_scorecard": {
     "lng_terminal": {
@@ -10,6 +13,7 @@
       "matched_epa_frs": 9,
       "epa_frs_match_pct": 47.4,
       "with_coordinates": 9,
+      "linked_noaa_coastal_station_50km": 9,
       "matched_btugraph_company": 6
     },
     "nuclear_plant": {
@@ -17,6 +21,7 @@
       "matched_epa_frs": 56,
       "epa_frs_match_pct": 100.0,
       "with_coordinates": 56,
+      "linked_noaa_coastal_station_50km": 20,
       "matched_btugraph_company": 21
     },
     "refinery": {
@@ -24,6 +29,7 @@
       "matched_epa_frs": 109,
       "epa_frs_match_pct": 83.8,
       "with_coordinates": 110,
+      "linked_noaa_coastal_station_50km": 52,
       "matched_btugraph_company": 41
     },
     "nuclear_units": {
@@ -33,7 +39,21 @@
     },
     "lng_trains": {
       "total_trains_or_phases": 47
+    },
+    "noaa_coops_stations": {
+      "total_stations": 303,
+      "coastal_facilities_linked_within_50km": 81
+    },
+    "usace_navigation_locks": {
+      "total_locks": 234,
+      "with_coordinates": 234
+    },
+    "eia_interstate_gas_pipelines": {
+      "total_active_pipelines": 169,
+      "total_state_border_crossings": 653,
+      "latest_year": 2025,
+      "matched_btugraph_company": 3
     }
   },
-  "source_rights_notice": "Underlying federal registries (EIA-820, EIA-860M, EIA Liquefaction Capacity, EPA FRS, EPA GHGRP, NRC) are U.S. government works (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's crosswalk schema, linkage classifications, documentation, and reference scripts are released under CC-BY-4.0 and MIT."
+  "source_rights_notice": "Underlying federal registries (EIA-820, EIA-860M, EIA Liquefaction Capacity, EIA State-to-State Pipeline Capacity, EPA FRS, EPA GHGRP, NRC, USACE Navigation Locks, NOAA CO-OPS) are U.S. government works (public domain at the source under 17 U.S.C. 105). OilPriceAPI grants no rights in upstream agency data. OilPriceAPI's crosswalk schema, linkage classifications, documentation, and reference scripts are released under CC-BY-4.0 and MIT."
 }

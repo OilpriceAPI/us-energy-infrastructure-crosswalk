@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "sources": [
     {
       "name": "EIA-820 Refinery Capacity Report (2026)",
@@ -36,6 +36,24 @@
       "agency": "U.S. EIA",
       "url": "https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx",
       "sha256": "c9acf6dc640b7428eb4370c9b44149df73bab5dec3b9b5f88b93c0b815142677"
+    },
+    {
+      "name": "NOAA CO-OPS Water-Level Stations Directory",
+      "agency": "U.S. NOAA",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels",
+      "sha256": "302346374a3eb340f7d3ee0bc1c464b7cf81163e85290c7e617c9f3b23639631"
+    },
+    {
+      "name": "USACE Official Navigation Locks Geospatial Registry",
+      "agency": "U.S. Army Corps of Engineers",
+      "url": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Locks/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=json",
+      "sha256": "be20bfa0da63993ee5b635bd126e6e591170792f313871ec3045bc2432af8765"
+    },
+    {
+      "name": "EIA State-to-State Natural Gas Pipeline Capacity (2025)",
+      "agency": "U.S. EIA",
+      "url": "https://www.eia.gov/naturalgas/pipelines/EIA-StatetoStateCapacity.xlsx",
+      "sha256": "470bf6eebccd14c521a91032965a9c9c36b7c33488795bcd05d435c59e66a858"
     },
     {
       "name": "BTU Graph Companies Directory",

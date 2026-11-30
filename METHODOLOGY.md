@@ -1,6 +1,6 @@
-# Canonical U.S. Energy Infrastructure Entity Crosswalk — Methodology (v1.0)
+# Canonical U.S. Energy Infrastructure Entity Crosswalk — Methodology (v1.1)
 
-**Version:** `1.0.0` (built `2026-11-29`)  
+**Version:** `1.1.0` (built `2026-11-29`; Zenodo Concept DOI [`10.5281/zenodo.24665046`](https://doi.org/10.5281/zenodo.24665046))  
 **Publisher:** OilPriceAPI Research ([oilpriceapi.com](https://www.oilpriceapi.com))  
 **Feedback:** Open to peer review, mismatch corrections, and registry expansion requests — see [CONTRIBUTING.md](CONTRIBUTING.md).  
 **License:** Methodology, schema, and linkage classifications `CC-BY-4.0`; reference code `MIT`; underlying federal registries are U.S. federal government works (public domain at the source under 17 U.S.C. § 105; see [NOTICE.md](NOTICE.md)).
@@ -70,28 +70,39 @@ Each facility receives a deterministic, URL-safe canonical identifier designed t
 2. **EPA GHGRP / FRS Linkage (`9 / 19` terminals):**  
    Matching same-state EPA GHGRP LNG facilities (`2023` reporting year) yields **`9 / 19` (`47.4%`)** matches — covering the operating U.S. commercial export fleet reporting emissions in 2023. The `10` unmatched entries are pre-construction, under-construction, or offshore projects (e.g., `Port Arthur LNG`, `Rio Grande LNG`, `Woodside Louisiana LNG`, `Commonwealth LNG`, `Delfin FLNG`, `Alaska LNG`, `Texas LNG`) that are not expected to appear in 2023 EPA GHGRP operational emissions filings.
 
+### 4.4 `v1.1.0` Additions — Coastal Port Proximity, Inland Locks & Interstate Gas Pipelines
+
+1. **NOAA CO-OPS Coastal Marine Station Proximity (`<= 50.0 km` haversine threshold):**  
+   Every geocoded facility in `energy_assets_v1` is evaluated against all **`303`** official U.S. NOAA CO-OPS water-level stations (`api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels`). When the nearest station lies within `50.0 km`, `nearest_noaa_station_id`, `nearest_noaa_station_name`, and `nearest_noaa_distance_km` are populated (`81` coastal facilities linked: **`9/9`** geocoded LNG terminals, **`52`** coastal refineries, and **`20`** coastal/Great-Lakes nuclear plants). Inland facilities beyond `50 km` remain explicitly `null`.
+2. **USACE Official Navigation Locks (`usace_navigation_locks_v1`):**  
+   All **`234`** official U.S. Army Corps of Engineers navigation locks from the federal NTAD/USACE FeatureServer (`NDCCODE`, `RIVERCD`, `LOCKCD`, river, mile marker, chamber length/width, year opened, district/division, and `100%` WGS84 coordinates), assigned deterministic `opa_lock_id` keys (`us-lock-{river_code}-{lock_code}`).
+3. **EIA Interstate Natural Gas Pipelines (`eia_interstate_gas_pipelines_v1` + `eia_pipeline_state_crossings_v1`):**  
+   Normalized from EIA's official `EIA-StatetoStateCapacity.xlsx` (`Pipeline State2State Capacity` sheet, latest year **`2025`**): **`169`** active interstate natural gas pipelines (`opa_pipeline_id`, states/regions served, aggregate border capacity in `MMcf/d`) backed by **`653`** county- and state-level border crossings.
+
 ---
 
-## 5. Coverage Scorecard (`v1.0.0`, `2026-11-29`)
+## 5. Coverage Scorecard (`v1.1.0`, `2026-11-29`)
 
-| Asset Class / Table | Total Rows | Matched EPA FRS | EPA FRS % | With Coordinates | BTU Graph Link |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| `refinery` | `130` | `109` *(110 GHGRP)* | `83.8%` | `110` | `41` |
-| `nuclear_plant` | `56` | `56` | **`100.0%`** | `56` | `21` |
-| `lng_terminal` | `19` | `9` *(operating fleet)* | `47.4%` | `9` | `6` |
-| **Master `energy_assets_v1`** | **`205`** | **`174`** | **`84.9%`** | **`175`** | **`68`** |
-| `nuclear_units_v1` (child) | `96` | `96` (via plant) | `100.0%` | — | — (`95/96` NRC = `99.0%`) |
-| `lng_trains_v1` (child) | `47` | — | — | — | — |
-| `unmatched_review_queue.csv` | `31` | — | — | — | — *(20 ref + 10 LNG + 1 nuc unit)* |
+| Asset Class / Table | Total Rows | Matched EPA FRS | EPA FRS % | Coordinates | NOAA `<= 50 km` | BTU Graph Link |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `refinery` | `130` | `109` *(110 GHGRP)* | `83.8%` | `110` | `52` | `41` |
+| `nuclear_plant` | `56` | `56` | **`100.0%`** | `56` | `20` | `21` |
+| `lng_terminal` | `19` | `9` *(operating fleet)* | `47.4%` | `9` | `9` | `6` |
+| **Master `energy_assets_v1`** | **`205`** | **`174`** | **`84.9%`** | **`175`** | **`81`** | **`68`** |
+| `nuclear_units_v1` (child) | `96` | `96` (via plant) | `100.0%` | — | — | — (`95/96` NRC = `99.0%`) |
+| `lng_trains_v1` (child) | `47` | — | — | — | — | — |
+| `usace_navigation_locks_v1` | `234` | — | — | `234` (`100%`) | — | — |
+| `eia_interstate_gas_pipelines_v1` | `169` | — | — | — | — | `3` (`653` border crossings) |
+| `noaa_coops_stations_v1` | `303` | — | — | `303` (`100%`) | — | — |
+| `unmatched_review_queue.csv` | `31` | — | — | — | — | — *(20 ref + 10 LNG + 1 nuc unit)* |
 
 ---
 
 ## 6. Roadmap & Open Invitation for Feedback
 
-This `v1.0` release intentionally prioritizes **verifiable precision over sprawling coverage** across ~205 major physical facilities. Planned `v1.1+` additions (prioritized by community feedback):
-- **FERC Interstate Natural Gas Pipelines:** `NAESB / FERC TSP DUNS` ↔ `PHMSA Operator ID` ↔ primary physical hub mappings.
-- **U.S. Inland Waterway Locks & Gulf Ports:** `USACE` Lock IDs ↔ `NOAA PORTS` marine stations.
+Planned `v1.2+` additions (prioritized by community feedback):
+- **NAESB / FERC TSP DUNS ↔ PHMSA Operator ID** linkage onto `opa_pipeline_id`.
 - **Manual resolution of `unmatched_review_queue.csv`** via cited `.gov` evidence PRs.
-- **Longitudinal measurement tables (`v2.0`):** Once multi-week operational captures mature, federal outage/derate/disruption time series will join directly onto `opa_asset_id`.
+- **Longitudinal measurement tables (`v2.0`):** Once multi-week operational captures mature, federal outage/derate/disruption time series will join directly onto `opa_asset_id` and `opa_lock_id`.
 
 We warmly welcome corrections, missing federal IDs, and schema suggestions via [GitHub Issues](https://github.com/OilpriceAPI/us-energy-infrastructure-crosswalk/issues).
